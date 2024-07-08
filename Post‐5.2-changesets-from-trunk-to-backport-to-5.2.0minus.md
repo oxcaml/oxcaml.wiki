@@ -22,15 +22,16 @@
 ```
 6964d3a90f84402ed6066fb1821679435e063067 (no PR)
 13079: Save and restore frame pointer across Iextcall on ARM64
+13261: Restore GDB backtrace on Linux
+13241: Add CFI_SIGNAL_FRAME to ARM64 and RiscV runtimes.
+13194: arm64: use pair load/store instructions when operating on trap handlers.
 ```
 
 ## To skip
 
 ```
 13271: Add CFI expressions for RISC-V stack switch between C and OCaml.
-13261: Restore GDB backtrace on Linux
 13252: [bytecode runtime] Rework fixed register assignments on m68k
-13241: Add CFI_SIGNAL_FRAME to ARM64 and RiscV runtimes.
 13238: Enable software prefetching on MSVC and clang-cl x86 and x86_64
 13239: Detect labels as values C extension to enable threaded code interpretation
 13083: Use macros from `limits.h` to prevent signed integer wrap-around warnigns
@@ -41,7 +42,6 @@
 12951: Constify C constructors, arrays, and flags tables (take 2)
 13205: [runtime] minor cleanup in amd64.S
 13200: Do not pass CFLAGS to linker
-13194: arm64: use pair load/store instructions when operating on trap handlers.
 13164: More configure fixes
 13166: MinGW/MSVC Sys.rename cornercase regression
 12927: Minor runtime/caml/m.h.in simplification
