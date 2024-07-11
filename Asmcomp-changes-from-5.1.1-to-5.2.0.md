@@ -11,8 +11,7 @@
 `0c963ceb4d02ea4b01aacf2c30dfdc9d61f28e6a | merge PR12715 |` [disable CSE for atomic loads](https://github.com/ocaml/ocaml//pull/12715)  
 `80ca7e797b44f85e579feafec190e07183c78ed7 | merge PR12640 |` [Make the module separator used in symbol names configurable](https://github.com/ocaml/ocaml//pull/12640)  
 `a0bbd7c79f0a1e8b497efb8068782e809409dd8a | merge PR12181 |` [Simplify calls to caml_int_compare (and similar functions) (was #1809)](https://github.com/ocaml/ocaml//pull/12181)  
-`0cdac0311f66e013e21647ce51b8714acfbf8b10 | merge PR12669 |` [Remove global state in asmcomp/schedgen](https://github.com/ocaml/ocaml//pull/12669)  
-`bd1fb55edb511bc32a07e0301ca9e13b20b6ef6e | merge PR12634 |` [Simplify TSan backtrace bookkeeping upon raise](https://github.com/ocaml/ocaml//pull/12634)  
+`0cdac0311f66e013e21647ce51b8714acfbf8b10 | merge PR12669 |` [Remove global state in asmcomp/schedgen](https://github.com/ocaml/ocaml//pull/12669)    
 `e3c59ebd906c61e70e69343d1998090940c822a7 | non-merge     |` [asmcomp/*/emit.mlp: use tabs in generated asm where appropriate (#12607)](https://github.com/ocaml/ocaml//commit/e3c59ebd906c61e70e69343d1998090940c822a7)  
 `04e0e5dcbec8cbdfd250b9667b102673604bc869 | non-merge     |` [Propagate the classification from Rec_check (#12551)](https://github.com/ocaml/ocaml//commit/04e0e5dcbec8cbdfd250b9667b102673604bc869)  
 `c2b87d8fad99f8b069a7164adf291457e29b3426 | merge PR12389 |` [Unified metadata for compilation files (or no more capitalize_ascii) ](https://github.com/ocaml/ocaml//pull/12389)  
@@ -27,7 +26,10 @@
 
 # In progress
 
-(https://github.com/ocaml-flambda/flambda-backend/pull/2769) `c717b6b47e8308c6ba7037590ac92bc81b53f9e5 | merge PR12114 |` [Add ThreadSanitizer support](https://github.com/ocaml/ocaml//pull/12114)  
+## https://github.com/ocaml-flambda/flambda-backend/pull/2769
+
+- `c717b6b47e8308c6ba7037590ac92bc81b53f9e5 | merge PR12114 |` [Add ThreadSanitizer support](https://github.com/ocaml/ocaml//pull/12114)  
+- `bd1fb55edb511bc32a07e0301ca9e13b20b6ef6e | merge PR12634 |` [Simplify TSan backtrace bookkeeping upon raise](https://github.com/ocaml/ocaml//pull/12634)
 
 
 # To do later / arm64
