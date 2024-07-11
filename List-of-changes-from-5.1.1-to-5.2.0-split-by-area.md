@@ -1,6 +1,3 @@
-mark@m3 ocaml-ocaml % /Users/mark/dev/generate_pr_change_lists.sh
-# Changes from 5.1.1 to 5.2.0
-
 ## asmcomp
 
 `5f767ecff09c07d02180dbfb382e6fc0f72f5a9c | merge PR13079 |` [Save and restore frame pointer across Iextcall on ARM64](https://github.com/ocaml/ocaml//pull/13079)  
