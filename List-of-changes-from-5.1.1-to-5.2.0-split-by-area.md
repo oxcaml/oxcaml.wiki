@@ -768,7 +768,7 @@
 `1dbc0100 | non-merge     |` [Move the `[[noreturn]]` attribute to the front of the declaration (#12468)](https://github.com/ocaml/ocaml//commit/1dbc01004a07b7577b046bc5ec3d7c927d4d2dac)  
 `829e32d2 | non-merge     |` [Use `CAMLnoret` instead of `CAMLnoreturn_{start,end}` (#12235)](https://github.com/ocaml/ocaml//commit/829e32d2c5138f477bcd6a333633e8f250ba30b7)  
 
-## Makefile Makefile.best_binaries Makefile.build_config.in Makefile.common Makefile.config.in Makefile.config_if_required Makefile.dev Makefile.menhir aclocal.m4 build-aux configure.ac dune dune-project ocaml-variants.opam
+## Misc files at the root
 
 `74a76cc2 | non-merge     |` [release 5.2.0](https://github.com/ocaml/ocaml//commit/74a76cc2f2588eb18a443a60918f040838292ac7)  
 `5ead9e83 | non-merge     |` [last commit before tagging 5.2.0](https://github.com/ocaml/ocaml//commit/5ead9e83ff1d9c7d67346a41219bcf4791156ad3)  
