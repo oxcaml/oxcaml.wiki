@@ -1,5 +1,7 @@
 ## To backport
 
+N.B. Some of these may already have been cherry-picked to the 5.2 branch, mshinwell will go through this list again.
+
 ```
 12579: OS-based Synchronisation for Stop-the-World Sections
 13188: unix: move Int_val outside blocking section
