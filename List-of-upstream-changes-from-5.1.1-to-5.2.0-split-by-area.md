@@ -1,5 +1,6 @@
-merge PR = this is a merge commit
-non-merge = this is a non-PR commit, or a squash+merge PR commit.  In the latter case you can click through to get to the PR page.
+`merge PR` = this is a merge commit
+
+`non-merge` = this is a non-PR commit, or a squash+merge PR commit.  In the latter case you can click through to get to the PR page.
 
 ## asmcomp
 
