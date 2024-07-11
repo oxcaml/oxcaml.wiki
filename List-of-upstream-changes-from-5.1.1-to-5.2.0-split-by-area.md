@@ -1,3 +1,6 @@
+merge PR = this is a merge commit
+non-merge = this is a non-PR commit, or a squash+merge PR commit.  In the latter case you can click through to get to the PR page.
+
 ## asmcomp
 
 `5f767ecf | merge PR13079 |` [Save and restore frame pointer across Iextcall on ARM64](https://github.com/ocaml/ocaml//pull/13079)  
