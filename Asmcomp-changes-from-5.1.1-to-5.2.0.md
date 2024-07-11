@@ -1,6 +1,5 @@
 # TO TRIAGE
-
-`5f767ecff09c07d02180dbfb382e6fc0f72f5a9c | merge PR13079 |` [Save and restore frame pointer across Iextcall on ARM64](https://github.com/ocaml/ocaml//pull/13079)  
+ 
 `df184c8e281373578e83df0e4e3e9adcecc30ffd | non-merge     |` [#12984: restore the filename computation for companion cmi (#12987)](https://github.com/ocaml/ocaml//commit/df184c8e281373578e83df0e4e3e9adcecc30ffd)  
 `45e6bd6f55004bc4a5e226f93d5825f28dcb397b | non-merge     |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/45e6bd6f55004bc4a5e226f93d5825f28dcb397b)  
 `ec375fe25d4e06433f64acc8fa1dcbcb0b6f9e13 | merge PR12505 |` [Initialize the block allocated by `caml_alloc_shr_check_gc`](https://github.com/ocaml/ocaml//pull/12505)  
@@ -19,13 +18,23 @@
 `c2b87d8fad99f8b069a7164adf291457e29b3426 | merge PR12389 |` [Unified metadata for compilation files (or no more capitalize_ascii) ](https://github.com/ocaml/ocaml//pull/12389)  
 `bde2dd692a1973f3fcbde4840c8f747b033e3a28 | non-merge     |` [Refactor the computation of stack frame parameters (#12242)](https://github.com/ocaml/ocaml//commit/bde2dd692a1973f3fcbde4840c8f747b033e3a28)  
 `42035d062c712a3530766cc63efb277514d46af3 | non-merge     |` [Extend [@untagged] external attribute to all immediate types](https://github.com/ocaml/ocaml//commit/42035d062c712a3530766cc63efb277514d46af3)  
-`c717b6b47e8308c6ba7037590ac92bc81b53f9e5 | merge PR12114 |` [Add ThreadSanitizer support](https://github.com/ocaml/ocaml//pull/12114)  
 `7810957dec3137ad386bd529c32e61659102398c | merge PR12059 |` [Correct size for recursive values with branching](https://github.com/ocaml/ocaml//pull/12059)  
 `06de6bc73ffaf95b7cfee898dce649e50a490391 | merge PR12210 |` [compiler messages: a semantic tag for quoting inline code](https://github.com/ocaml/ocaml//pull/12210)  
 `08276afddb09dfe2d771bf1a70a2222165e9f6fb | non-merge     |` [Support 16-bit floating-point numbers as elements of bigarrays (#10775)](https://github.com/ocaml/ocaml//commit/08276afddb09dfe2d771bf1a70a2222165e9f6fb)  
-`10ff471466d590c5304b01f0ed4cc05f8cd4b70d | merge PR10111 |` [Allowing displaying multi-line backtrace locations in the same way as errors](https://github.com/ocaml/ocaml//pull/10111)  
-`3a13fe6443aaac27007031e8affecf7a08342ddd | non-merge     |` [ARM64: emit stack reallocation code before the body of the function (#12277)](https://github.com/ocaml/ocaml//commit/3a13fe6443aaac27007031e8affecf7a08342ddd)  
+`10ff471466d590c5304b01f0ed4cc05f8cd4b70d | merge PR10111 |` [Allowing displaying multi-line backtrace locations in the same way as errors](https://github.com/ocaml/ocaml//pull/10111)   
 `8d1af245ef46e40652be4509f03ab600405aef63 | non-merge     |` [Instruction scheduling: do not reorder atomic loads (#12248)](https://github.com/ocaml/ocaml//commit/8d1af245ef46e40652be4509f03ab600405aef63)  
+
+
+# In progress
+
+`c717b6b47e8308c6ba7037590ac92bc81b53f9e5 | merge PR12114 |` [Add ThreadSanitizer support](https://github.com/ocaml/ocaml//pull/12114)  
+
+
+# To do later / arm64
+
+`5f767ecff09c07d02180dbfb382e6fc0f72f5a9c | merge PR13079 |` [Save and restore frame pointer across Iextcall on ARM64](https://github.com/ocaml/ocaml//pull/13079) 
+`3a13fe6443aaac27007031e8affecf7a08342ddd | non-merge     |` [ARM64: emit stack reallocation code before the body of the function (#12277)](https://github.com/ocaml/ocaml//commit/3a13fe6443aaac27007031e8affecf7a08342ddd) 
+
 
 # Not needed (unsupported backends and OSes)
 
