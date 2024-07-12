@@ -3,8 +3,6 @@
 `df184c8e281373578e83df0e4e3e9adcecc30ffd | non-merge     |` [#12984: restore the filename computation for companion cmi (#12987)](https://github.com/ocaml/ocaml//commit/df184c8e281373578e83df0e4e3e9adcecc30ffd)  
 `45e6bd6f55004bc4a5e226f93d5825f28dcb397b | non-merge     |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/45e6bd6f55004bc4a5e226f93d5825f28dcb397b)  
 `ec375fe25d4e06433f64acc8fa1dcbcb0b6f9e13 | merge PR12505 |` [Initialize the block allocated by `caml_alloc_shr_check_gc`](https://github.com/ocaml/ocaml//pull/12505)  
-`58024e014570ef6852eb92dda4720a5b0966069f | non-merge     |` [dune: check-typo](https://github.com/ocaml/ocaml//commit/58024e014570ef6852eb92dda4720a5b0966069f)  
-`d09c3a7661f58a9464649527c0a4c2ff4bb66869 | non-merge     |` [dune: fix some build errors](https://github.com/ocaml/ocaml//commit/d09c3a7661f58a9464649527c0a4c2ff4bb66869)  
 `c2476e3db91949fe1d4355ec69e2860623c860c1 | merge PR12735 |` [Store both ends of the stack chain in continuations](https://github.com/ocaml/ocaml//pull/12735)  
 `1537083e31490e0dbfebaf557ca0f8379099e271 | merge PR12608 |` [Add Constant and Class classifications for recursive bindings](https://github.com/ocaml/ocaml//pull/12608)  
 `80ca7e797b44f85e579feafec190e07183c78ed7 | merge PR12640 |` [Make the module separator used in symbol names configurable](https://github.com/ocaml/ocaml//pull/12640)  
@@ -40,6 +38,12 @@
 
 `5f767ecff09c07d02180dbfb382e6fc0f72f5a9c | merge PR13079 |` [Save and restore frame pointer across Iextcall on ARM64](https://github.com/ocaml/ocaml//pull/13079) 
 `3a13fe6443aaac27007031e8affecf7a08342ddd | non-merge     |` [ARM64: emit stack reallocation code before the body of the function (#12277)](https://github.com/ocaml/ocaml//commit/3a13fe6443aaac27007031e8affecf7a08342ddd) 
+
+
+# Not needed (build)
+
+`58024e014570ef6852eb92dda4720a5b0966069f | non-merge     |` [dune: check-typo](https://github.com/ocaml/ocaml//commit/58024e014570ef6852eb92dda4720a5b0966069f)  
+`d09c3a7661f58a9464649527c0a4c2ff4bb66869 | non-merge     |` [dune: fix some build errors](https://github.com/ocaml/ocaml//commit/d09c3a7661f58a9464649527c0a4c2ff4bb66869)  
 
 
 # Not needed (unsupported backends and OSes)
