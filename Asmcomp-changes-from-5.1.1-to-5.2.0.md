@@ -1,6 +1,5 @@
 # To do (backend, with small bits in runtime)
- 
-- `a0bbd7c79f0a1e8b497efb8068782e809409dd8a | merge PR12181 |` [Simplify calls to caml_int_compare (and similar functions) (was #1809)](https://github.com/ocaml/ocaml//pull/12181)      
+    
 - `bde2dd692a1973f3fcbde4840c8f747b033e3a28 | non-merge     |` [Refactor the computation of stack frame parameters (#12242)](https://github.com/ocaml/ocaml//commit/bde2dd692a1973f3fcbde4840c8f747b033e3a28)  
 - `10ff471466d590c5304b01f0ed4cc05f8cd4b70d | merge PR10111 |` [Allowing displaying multi-line backtrace locations in the same way as errors](https://github.com/ocaml/ocaml//pull/10111)     
 
@@ -43,7 +42,8 @@
 - `7810957dec3137ad386bd529c32e61659102398c | merge PR12059 |` [Correct size for recursive values with branching](https://github.com/ocaml/ocaml//pull/12059) 
 - `06de6bc73ffaf95b7cfee898dce649e50a490391 | merge PR12210 |` [compiler messages: a semantic tag for quoting inline code](https://github.com/ocaml/ocaml//pull/12210)  
 - `08276afddb09dfe2d771bf1a70a2222165e9f6fb | non-merge     |` [Support 16-bit floating-point numbers as elements of bigarrays (#10775)](https://github.com/ocaml/ocaml//commit/08276afddb09dfe2d771bf1a70a2222165e9f6fb) 
-- - `ec375fe25d4e06433f64acc8fa1dcbcb0b6f9e13 | merge PR12505 |` [Initialize the block allocated by `caml_alloc_shr_check_gc`](https://github.com/ocaml/ocaml//pull/12505)  
+- `ec375fe25d4e06433f64acc8fa1dcbcb0b6f9e13 | merge PR12505 |` [Initialize the block allocated by `caml_alloc_shr_check_gc`](https://github.com/ocaml/ocaml//pull/12505)  
+- `a0bbd7c79f0a1e8b497efb8068782e809409dd8a | merge PR12181 |` [Simplify calls to caml_int_compare (and similar functions) (was #1809)](https://github.com/ocaml/ocaml//pull/12181)   
 
 
 # To do later / arm64
