@@ -1,12 +1,9 @@
-# TO TRIAGE
+# To do (backend, with small bits in runtime)
  
-`df184c8e281373578e83df0e4e3e9adcecc30ffd | non-merge     |` [#12984: restore the filename computation for companion cmi (#12987)](https://github.com/ocaml/ocaml//commit/df184c8e281373578e83df0e4e3e9adcecc30ffd)  
 `ec375fe25d4e06433f64acc8fa1dcbcb0b6f9e13 | merge PR12505 |` [Initialize the block allocated by `caml_alloc_shr_check_gc`](https://github.com/ocaml/ocaml//pull/12505)  
-`c2476e3db91949fe1d4355ec69e2860623c860c1 | merge PR12735 |` [Store both ends of the stack chain in continuations](https://github.com/ocaml/ocaml//pull/12735)  
 `a0bbd7c79f0a1e8b497efb8068782e809409dd8a | merge PR12181 |` [Simplify calls to caml_int_compare (and similar functions) (was #1809)](https://github.com/ocaml/ocaml//pull/12181)  
 `0cdac0311f66e013e21647ce51b8714acfbf8b10 | merge PR12669 |` [Remove global state in asmcomp/schedgen](https://github.com/ocaml/ocaml//pull/12669)    
-`e3c59ebd906c61e70e69343d1998090940c822a7 | non-merge     |` [asmcomp/*/emit.mlp: use tabs in generated asm where appropriate (#12607)](https://github.com/ocaml/ocaml//commit/e3c59ebd906c61e70e69343d1998090940c822a7)  
-`c2b87d8fad99f8b069a7164adf291457e29b3426 | merge PR12389 |` [Unified metadata for compilation files (or no more capitalize_ascii) ](https://github.com/ocaml/ocaml//pull/12389)  
+`e3c59ebd906c61e70e69343d1998090940c822a7 | non-merge     |` [asmcomp/*/emit.mlp: use tabs in generated asm where appropriate (#12607)](https://github.com/ocaml/ocaml//commit/e3c59ebd906c61e70e69343d1998090940c822a7)   
 `bde2dd692a1973f3fcbde4840c8f747b033e3a28 | non-merge     |` [Refactor the computation of stack frame parameters (#12242)](https://github.com/ocaml/ocaml//commit/bde2dd692a1973f3fcbde4840c8f747b033e3a28)  
 `10ff471466d590c5304b01f0ed4cc05f8cd4b70d | merge PR10111 |` [Allowing displaying multi-line backtrace locations in the same way as errors](https://github.com/ocaml/ocaml//pull/10111)     
 
@@ -28,6 +25,9 @@
 
 # To do / overlaps with front-end and/or middle-end
 
+`c2b87d8fad99f8b069a7164adf291457e29b3426 | merge PR12389 |` [Unified metadata for compilation files (or no more capitalize_ascii) ](https://github.com/ocaml/ocaml//pull/12389) 
+`df184c8e281373578e83df0e4e3e9adcecc30ffd | non-merge     |` [#12984: restore the filename computation for companion cmi (#12987)](https://github.com/ocaml/ocaml//commit/df184c8e281373578e83df0e4e3e9adcecc30ffd)  
+`c2476e3db91949fe1d4355ec69e2860623c860c1 | merge PR12735 |` [Store both ends of the stack chain in continuations](https://github.com/ocaml/ocaml//pull/12735)  
 `45e6bd6f55004bc4a5e226f93d5825f28dcb397b | non-merge     |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/45e6bd6f55004bc4a5e226f93d5825f28dcb397b)  
 `1537083e31490e0dbfebaf557ca0f8379099e271 | merge PR12608 |` [Add Constant and Class classifications for recursive bindings](https://github.com/ocaml/ocaml//pull/12608) 
 `80ca7e797b44f85e579feafec190e07183c78ed7 | merge PR12640 |` [Make the module separator used in symbol names configurable](https://github.com/ocaml/ocaml//pull/12640) 
