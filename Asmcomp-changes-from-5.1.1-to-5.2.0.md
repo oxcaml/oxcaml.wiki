@@ -23,14 +23,14 @@
 
 # In progress
 
-## https://github.com/ocaml-flambda/flambda-backend/pull/2773
+## Atomic loads (https://github.com/ocaml-flambda/flambda-backend/pull/2773)
 
 - `3e326faa968a54425f8a76b3f6a5cb1561f15ae3 | merge PR12856 |` [Fix CSE across atomic loads again](https://github.com/ocaml/ocaml//pull/12856) 
 - `0c963ceb4d02ea4b01aacf2c30dfdc9d61f28e6a | merge PR12715 |` [disable CSE for atomic loads](https://github.com/ocaml/ocaml//pull/12715)  
 - `8d1af245ef46e40652be4509f03ab600405aef63 | non-merge     |` [Instruction scheduling: do not reorder atomic loads (#12248)](https://github.com/ocaml/ocaml//commit/8d1af245ef46e40652be4509f03ab600405aef63)
 
 
-## https://github.com/ocaml-flambda/flambda-backend/pull/2769
+## ThreadSanitizer (https://github.com/ocaml-flambda/flambda-backend/pull/2769)
 
 - `c717b6b47e8308c6ba7037590ac92bc81b53f9e5 | merge PR12114 |` [Add ThreadSanitizer support](https://github.com/ocaml/ocaml//pull/12114)  
 - `bd1fb55edb511bc32a07e0301ca9e13b20b6ef6e | merge PR12634 |` [Simplify TSan backtrace bookkeeping upon raise](https://github.com/ocaml/ocaml//pull/12634)
