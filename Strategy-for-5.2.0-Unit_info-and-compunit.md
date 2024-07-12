@@ -6,6 +6,8 @@ This page describes our strategy for merging 5.2.0 with respect to:
 
 Places that have `Compilation_unit.t` already on our side should stay like that, even if upstream has changed from `string` (or some other type) to `Unit_info.t`.
 
+**Possible change:** maybe we should change `modname` inside `Unit_info` to be of type `Compilation_unit.t`.
+
 ## `compunit`
 
 We're going to try to change things which use `Cmo_format.compunit` to use `Compilation_unit` instead.  This will clean up some existing code (e.g. deleting `Compilation_unit.to_global_ident_for_bytecode`).
