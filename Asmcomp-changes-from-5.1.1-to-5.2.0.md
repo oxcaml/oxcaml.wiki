@@ -3,12 +3,10 @@
 `df184c8e281373578e83df0e4e3e9adcecc30ffd | non-merge     |` [#12984: restore the filename computation for companion cmi (#12987)](https://github.com/ocaml/ocaml//commit/df184c8e281373578e83df0e4e3e9adcecc30ffd)  
 `45e6bd6f55004bc4a5e226f93d5825f28dcb397b | non-merge     |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/45e6bd6f55004bc4a5e226f93d5825f28dcb397b)  
 `ec375fe25d4e06433f64acc8fa1dcbcb0b6f9e13 | merge PR12505 |` [Initialize the block allocated by `caml_alloc_shr_check_gc`](https://github.com/ocaml/ocaml//pull/12505)  
-`3e326faa968a54425f8a76b3f6a5cb1561f15ae3 | merge PR12856 |` [Fix CSE across atomic loads again](https://github.com/ocaml/ocaml//pull/12856)  
 `58024e014570ef6852eb92dda4720a5b0966069f | non-merge     |` [dune: check-typo](https://github.com/ocaml/ocaml//commit/58024e014570ef6852eb92dda4720a5b0966069f)  
 `d09c3a7661f58a9464649527c0a4c2ff4bb66869 | non-merge     |` [dune: fix some build errors](https://github.com/ocaml/ocaml//commit/d09c3a7661f58a9464649527c0a4c2ff4bb66869)  
 `c2476e3db91949fe1d4355ec69e2860623c860c1 | merge PR12735 |` [Store both ends of the stack chain in continuations](https://github.com/ocaml/ocaml//pull/12735)  
 `1537083e31490e0dbfebaf557ca0f8379099e271 | merge PR12608 |` [Add Constant and Class classifications for recursive bindings](https://github.com/ocaml/ocaml//pull/12608)  
-`0c963ceb4d02ea4b01aacf2c30dfdc9d61f28e6a | merge PR12715 |` [disable CSE for atomic loads](https://github.com/ocaml/ocaml//pull/12715)  
 `80ca7e797b44f85e579feafec190e07183c78ed7 | merge PR12640 |` [Make the module separator used in symbol names configurable](https://github.com/ocaml/ocaml//pull/12640)  
 `a0bbd7c79f0a1e8b497efb8068782e809409dd8a | merge PR12181 |` [Simplify calls to caml_int_compare (and similar functions) (was #1809)](https://github.com/ocaml/ocaml//pull/12181)  
 `0cdac0311f66e013e21647ce51b8714acfbf8b10 | merge PR12669 |` [Remove global state in asmcomp/schedgen](https://github.com/ocaml/ocaml//pull/12669)    
@@ -20,11 +18,17 @@
 `7810957dec3137ad386bd529c32e61659102398c | merge PR12059 |` [Correct size for recursive values with branching](https://github.com/ocaml/ocaml//pull/12059)  
 `06de6bc73ffaf95b7cfee898dce649e50a490391 | merge PR12210 |` [compiler messages: a semantic tag for quoting inline code](https://github.com/ocaml/ocaml//pull/12210)  
 `08276afddb09dfe2d771bf1a70a2222165e9f6fb | non-merge     |` [Support 16-bit floating-point numbers as elements of bigarrays (#10775)](https://github.com/ocaml/ocaml//commit/08276afddb09dfe2d771bf1a70a2222165e9f6fb)  
-`10ff471466d590c5304b01f0ed4cc05f8cd4b70d | merge PR10111 |` [Allowing displaying multi-line backtrace locations in the same way as errors](https://github.com/ocaml/ocaml//pull/10111)   
-`8d1af245ef46e40652be4509f03ab600405aef63 | non-merge     |` [Instruction scheduling: do not reorder atomic loads (#12248)](https://github.com/ocaml/ocaml//commit/8d1af245ef46e40652be4509f03ab600405aef63)  
+`10ff471466d590c5304b01f0ed4cc05f8cd4b70d | merge PR10111 |` [Allowing displaying multi-line backtrace locations in the same way as errors](https://github.com/ocaml/ocaml//pull/10111)     
 
 
 # In progress
+
+## https://github.com/ocaml-flambda/flambda-backend/pull/2773
+
+- `3e326faa968a54425f8a76b3f6a5cb1561f15ae3 | merge PR12856 |` [Fix CSE across atomic loads again](https://github.com/ocaml/ocaml//pull/12856) 
+- `0c963ceb4d02ea4b01aacf2c30dfdc9d61f28e6a | merge PR12715 |` [disable CSE for atomic loads](https://github.com/ocaml/ocaml//pull/12715)  
+- `8d1af245ef46e40652be4509f03ab600405aef63 | non-merge     |` [Instruction scheduling: do not reorder atomic loads (#12248)](https://github.com/ocaml/ocaml//commit/8d1af245ef46e40652be4509f03ab600405aef63)
+
 
 ## https://github.com/ocaml-flambda/flambda-backend/pull/2769
 
