@@ -6,7 +6,7 @@ This page describes our strategy for merging 5.2.0 with respect to:
 
 Places that have `Compilation_unit.t` already on our side should stay like that, even if upstream has changed from `string` (or some other type) to `Unit_info.t`.
 
-**Possible change:** maybe we should change `modname` inside `Unit_info` to be of type `Compilation_unit.t`.
+**Possible change:** maybe we should change `modname` inside `Unit_info` to be of type `Compilation_unit.t`, but let's try to avoid this at first.
 
 ## `compunit`
 
