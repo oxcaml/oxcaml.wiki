@@ -1,13 +1,17 @@
 # To do (backend, with small bits in runtime)
  
 `ec375fe25d4e06433f64acc8fa1dcbcb0b6f9e13 | merge PR12505 |` [Initialize the block allocated by `caml_alloc_shr_check_gc`](https://github.com/ocaml/ocaml//pull/12505)  
-`a0bbd7c79f0a1e8b497efb8068782e809409dd8a | merge PR12181 |` [Simplify calls to caml_int_compare (and similar functions) (was #1809)](https://github.com/ocaml/ocaml//pull/12181)     
-`e3c59ebd906c61e70e69343d1998090940c822a7 | non-merge     |` [asmcomp/*/emit.mlp: use tabs in generated asm where appropriate (#12607)](https://github.com/ocaml/ocaml//commit/e3c59ebd906c61e70e69343d1998090940c822a7)   
+`a0bbd7c79f0a1e8b497efb8068782e809409dd8a | merge PR12181 |` [Simplify calls to caml_int_compare (and similar functions) (was #1809)](https://github.com/ocaml/ocaml//pull/12181)      
 `bde2dd692a1973f3fcbde4840c8f747b033e3a28 | non-merge     |` [Refactor the computation of stack frame parameters (#12242)](https://github.com/ocaml/ocaml//commit/bde2dd692a1973f3fcbde4840c8f747b033e3a28)  
 `10ff471466d590c5304b01f0ed4cc05f8cd4b70d | merge PR10111 |` [Allowing displaying multi-line backtrace locations in the same way as errors](https://github.com/ocaml/ocaml//pull/10111)     
 
 
 # In progress
+
+## Use tabs in generated asm (https://github.com/ocaml-flambda/flambda-backend/pull/2775)
+
+- `e3c59ebd906c61e70e69343d1998090940c822a7 | non-merge     |` [asmcomp/*/emit.mlp: use tabs in generated asm where appropriate (#12607)](https://github.com/ocaml/ocaml//commit/e3c59ebd906c61e70e69343d1998090940c822a7)  
+
 
 ## Scheduling refactoring (https://github.com/ocaml-flambda/flambda-backend/pull/2774)
 
