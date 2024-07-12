@@ -1,6 +1,7 @@
 This page describes our strategy for merging 5.2.0 with respect to:
 - the new `Unit_info` module
-- the new `compunit` type (e.g. `Cmo_format.compunit`).
+- the new `compunit` type (e.g. `Cmo_format.compunit`)
+- the new `Symtable.Compunit` module.
 
 ## `Unit_info`
 
