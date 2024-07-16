@@ -46,7 +46,8 @@ xclerc is working on this.
 
 ### 16-bit floats in bigarrays
 
-mshinwell has made the flambda2 changes for this.  The Cmm changes haven't been done yet.
+mshinwell has made the flambda2 and Cmm changes for this.
+Currently on the `merge-5.2` branch on flambda-backend.
 
 - `08276afddb09dfe2d771bf1a70a2222165e9f6fb | non-merge     |` [Support 16-bit floating-point numbers as elements of bigarrays (#10775)](https://github.com/ocaml/ocaml//commit/08276afddb09dfe2d771bf1a70a2222165e9f6fb) 
 
@@ -58,13 +59,14 @@ Just the `Emitaux` and `X86_proc` changes need doing, mshinwell has the rest in 
 
 ### Unit_info
 
-mshinwell has done the `Asmpackager` parts and will deal with the remainder of any middle/backend changes here, which are minor.
+mshinwell has done the `Asmpackager` parts (they are on the `merge-5.2` branch on flambda-backend) and will deal with the remainder of any middle/backend changes here, which are minor.
 
 - `c2b87d8fad99f8b069a7164adf291457e29b3426 | merge PR12389 |` [Unified metadata for compilation files (or no more capitalize_ascii) ](https://github.com/ocaml/ocaml//pull/12389)
 
 ### Extra argument to the "resume" primitive
 
-mshinwell will do this.
+mshinwell has made the flambda2 and Cmm changes for this.
+Currently on the `merge-5.2` branch on flambda-backend.
 
 - `c2476e3db91949fe1d4355ec69e2860623c860c1 | merge PR12735 |` [Store both ends of the stack chain in continuations](https://github.com/ocaml/ocaml//pull/12735)  
 
