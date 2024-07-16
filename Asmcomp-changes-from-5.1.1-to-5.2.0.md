@@ -2,12 +2,6 @@
       
 - `10ff471466d590c5304b01f0ed4cc05f8cd4b70d | merge PR10111 |` [Allowing displaying multi-line backtrace locations in the same way as errors](https://github.com/ocaml/ocaml//pull/10111)     
 
-
-## To do / overlaps with front-end and/or middle-end
-
-- `df184c8e281373578e83df0e4e3e9adcecc30ffd | non-merge     |` [#12984: restore the filename computation for companion cmi (#12987)](https://github.com/ocaml/ocaml//commit/df184c8e281373578e83df0e4e3e9adcecc30ffd)  
-
-
 ## In progress
 
 ### Extend `[@untagged]` external attribute to all immediate types (https://github.com/ocaml-flambda/flambda-backend/pull/2785)
@@ -61,7 +55,8 @@ Just the `Emitaux` and `X86_proc` changes need doing, mshinwell has the rest in 
 
 mshinwell has done the `Asmpackager` parts (they are on the `merge-5.2` branch on flambda-backend) and will deal with the remainder of any middle/backend changes here, which are minor.
 
-- `c2b87d8fad99f8b069a7164adf291457e29b3426 | merge PR12389 |` [Unified metadata for compilation files (or no more capitalize_ascii) ](https://github.com/ocaml/ocaml//pull/12389)
+- `c2b87d8fad99f8b069a7164adf291457e29b3426 | merge PR12389 |` [Unified metadata for compilation files (or no more capitalize_ascii) ](https://github.com/ocaml/ocaml//pull/12389)  
+- `df184c8e281373578e83df0e4e3e9adcecc30ffd | non-merge     |` [#12984: restore the filename computation for companion cmi (#12987)](https://github.com/ocaml/ocaml//commit/df184c8e281373578e83df0e4e3e9adcecc30ffd)  
 
 ### Extra argument to the "resume" primitive
 
