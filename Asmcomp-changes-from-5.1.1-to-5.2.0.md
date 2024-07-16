@@ -96,10 +96,9 @@ we should also consider the interactions with the stack checks, in particular wh
 ## Not needed (already present)
 
 - `ec375fe25d4e06433f64acc8fa1dcbcb0b6f9e13 | merge PR12505 |` [Initialize the block allocated by `caml_alloc_shr_check_gc`](https://github.com/ocaml/ocaml//pull/12505)  
-- `a0bbd7c79f0a1e8b497efb8068782e809409dd8a | merge PR12181 |` [Simplify calls to caml_int_compare (and similar functions) (was #1809)](https://github.com/ocaml/ocaml//pull/12181)   
+- `a0bbd7c79f0a1e8b497efb8068782e809409dd8a | merge PR12181 |` [Simplify calls to caml_int_compare (and similar functions) (was #1809)](https://github.com/ocaml/ocaml//pull/12181) 
 
-vlaviron please check:
-
+vlaviron confirmed we already have:
 - `04e0e5dcbec8cbdfd250b9667b102673604bc869 | non-merge     |` [Propagate the classification from Rec_check (#12551)](https://github.com/ocaml/ocaml//commit/04e0e5dcbec8cbdfd250b9667b102673604bc869) 
 - `7810957dec3137ad386bd529c32e61659102398c | merge PR12059 |` [Correct size for recursive values with branching](https://github.com/ocaml/ocaml//pull/12059)
 - `45e6bd6f55004bc4a5e226f93d5825f28dcb397b | non-merge     |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/45e6bd6f55004bc4a5e226f93d5825f28dcb397b)  
