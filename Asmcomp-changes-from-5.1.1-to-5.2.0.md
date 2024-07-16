@@ -3,6 +3,11 @@
 - `10ff471466d590c5304b01f0ed4cc05f8cd4b70d | merge PR10111 |` [Allowing displaying multi-line backtrace locations in the same way as errors](https://github.com/ocaml/ocaml//pull/10111)     
 
 
+## To do / overlaps with front-end and/or middle-end
+
+- `df184c8e281373578e83df0e4e3e9adcecc30ffd | non-merge     |` [#12984: restore the filename computation for companion cmi (#12987)](https://github.com/ocaml/ocaml//commit/df184c8e281373578e83df0e4e3e9adcecc30ffd)  
+
+
 ## In progress
 
 ### Extend `[@untagged]` external attribute to all immediate types (https://github.com/ocaml-flambda/flambda-backend/pull/2785)
@@ -69,9 +74,6 @@ mshinwell has done `Asmpackager` and Flambda 2 changes required for this.  mshin
 
 - `06de6bc73ffaf95b7cfee898dce649e50a490391 | merge PR12210 |` [compiler messages: a semantic tag for quoting inline code](https://github.com/ocaml/ocaml//pull/12210)  
 
-## To do / overlaps with front-end and/or middle-end
-
-- `df184c8e281373578e83df0e4e3e9adcecc30ffd | non-merge     |` [#12984: restore the filename computation for companion cmi (#12987)](https://github.com/ocaml/ocaml//commit/df184c8e281373578e83df0e4e3e9adcecc30ffd)  
 
 ## To do later
 
