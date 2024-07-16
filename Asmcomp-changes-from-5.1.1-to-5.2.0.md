@@ -42,7 +42,6 @@
 - `7810957dec3137ad386bd529c32e61659102398c | merge PR12059 |` [Correct size for recursive values with branching](https://github.com/ocaml/ocaml//pull/12059) 
 - `06de6bc73ffaf95b7cfee898dce649e50a490391 | merge PR12210 |` [compiler messages: a semantic tag for quoting inline code](https://github.com/ocaml/ocaml//pull/12210)  
 - `08276afddb09dfe2d771bf1a70a2222165e9f6fb | non-merge     |` [Support 16-bit floating-point numbers as elements of bigarrays (#10775)](https://github.com/ocaml/ocaml//commit/08276afddb09dfe2d771bf1a70a2222165e9f6fb) 
-- `ec375fe25d4e06433f64acc8fa1dcbcb0b6f9e13 | merge PR12505 |` [Initialize the block allocated by `caml_alloc_shr_check_gc`](https://github.com/ocaml/ocaml//pull/12505)  
 - `a0bbd7c79f0a1e8b497efb8068782e809409dd8a | merge PR12181 |` [Simplify calls to caml_int_compare (and similar functions) (was #1809)](https://github.com/ocaml/ocaml//pull/12181)   
 
 
@@ -50,6 +49,11 @@
 
 - `5f767ecff09c07d02180dbfb382e6fc0f72f5a9c | merge PR13079 |` [Save and restore frame pointer across Iextcall on ARM64](https://github.com/ocaml/ocaml//pull/13079) 
 - `3a13fe6443aaac27007031e8affecf7a08342ddd | non-merge     |` [ARM64: emit stack reallocation code before the body of the function (#12277)](https://github.com/ocaml/ocaml//commit/3a13fe6443aaac27007031e8affecf7a08342ddd) 
+
+
+# Not needed (already present)
+
+- `ec375fe25d4e06433f64acc8fa1dcbcb0b6f9e13 | merge PR12505 |` [Initialize the block allocated by `caml_alloc_shr_check_gc`](https://github.com/ocaml/ocaml//pull/12505)  
 
 
 # Not needed (build)
