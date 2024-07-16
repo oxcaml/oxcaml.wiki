@@ -6,6 +6,11 @@
 
 # In progress
 
+## Extend `[@untagged]` external attribute to all immediate types (https://github.com/ocaml-flambda/flambda-backend/pull/2785)
+
+- - `42035d062c712a3530766cc63efb277514d46af3 | non-merge     |` [Extend [@untagged] external attribute to all immediate types](https://github.com/ocaml/ocaml//commit/42035d062c712a3530766cc63efb277514d46af3) 
+
+
 ## Use tabs in generated asm (https://github.com/ocaml-flambda/flambda-backend/pull/2775)
 
 - `e3c59ebd906c61e70e69343d1998090940c822a7 | non-merge     |` [asmcomp/*/emit.mlp: use tabs in generated asm where appropriate (#12607)](https://github.com/ocaml/ocaml//commit/e3c59ebd906c61e70e69343d1998090940c822a7)  
@@ -38,7 +43,6 @@
 - `1537083e31490e0dbfebaf557ca0f8379099e271 | merge PR12608 |` [Add Constant and Class classifications for recursive bindings](https://github.com/ocaml/ocaml//pull/12608) 
 - `80ca7e797b44f85e579feafec190e07183c78ed7 | merge PR12640 |` [Make the module separator used in symbol names configurable](https://github.com/ocaml/ocaml//pull/12640) 
 - `04e0e5dcbec8cbdfd250b9667b102673604bc869 | non-merge     |` [Propagate the classification from Rec_check (#12551)](https://github.com/ocaml/ocaml//commit/04e0e5dcbec8cbdfd250b9667b102673604bc869) 
-- `42035d062c712a3530766cc63efb277514d46af3 | non-merge     |` [Extend [@untagged] external attribute to all immediate types](https://github.com/ocaml/ocaml//commit/42035d062c712a3530766cc63efb277514d46af3) 
 - `7810957dec3137ad386bd529c32e61659102398c | merge PR12059 |` [Correct size for recursive values with branching](https://github.com/ocaml/ocaml//pull/12059) 
 - `06de6bc73ffaf95b7cfee898dce649e50a490391 | merge PR12210 |` [compiler messages: a semantic tag for quoting inline code](https://github.com/ocaml/ocaml//pull/12210)  
 - `08276afddb09dfe2d771bf1a70a2222165e9f6fb | non-merge     |` [Support 16-bit floating-point numbers as elements of bigarrays (#10775)](https://github.com/ocaml/ocaml//commit/08276afddb09dfe2d771bf1a70a2222165e9f6fb) 
