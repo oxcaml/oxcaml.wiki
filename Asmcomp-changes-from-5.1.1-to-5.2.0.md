@@ -1,6 +1,5 @@
 ## To do (backend, with small bits in runtime)
-    
-- `bde2dd692a1973f3fcbde4840c8f747b033e3a28 | non-merge     |` [Refactor the computation of stack frame parameters (#12242)](https://github.com/ocaml/ocaml//commit/bde2dd692a1973f3fcbde4840c8f747b033e3a28)  
+      
 - `10ff471466d590c5304b01f0ed4cc05f8cd4b70d | merge PR10111 |` [Allowing displaying multi-line backtrace locations in the same way as errors](https://github.com/ocaml/ocaml//pull/10111)     
 
 
@@ -76,7 +75,12 @@ mshinwell has done `Asmpackager` and Flambda 2 changes required for this.  mshin
 
 ## To do later
 
-arm64 backend:
+### stack frames
+
+- `bde2dd692a1973f3fcbde4840c8f747b033e3a28 | non-merge     |` [Refactor the computation of stack frame parameters (#12242)](https://github.com/ocaml/ocaml//commit/bde2dd692a1973f3fcbde4840c8f747b033e3a28)
+
+
+### arm64 backend
 
 - `5f767ecff09c07d02180dbfb382e6fc0f72f5a9c | merge PR13079 |` [Save and restore frame pointer across Iextcall on ARM64](https://github.com/ocaml/ocaml//pull/13079) 
 - `3a13fe6443aaac27007031e8affecf7a08342ddd | non-merge     |` [ARM64: emit stack reallocation code before the body of the function (#12277)](https://github.com/ocaml/ocaml//commit/3a13fe6443aaac27007031e8affecf7a08342ddd) 
