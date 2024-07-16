@@ -18,7 +18,7 @@ xclerc is working on this.  PR merged.
 
 ### Scheduling refactoring (https://github.com/ocaml-flambda/flambda-backend/pull/2774)
 
-xclerc is working on this, but maybe we should just delete the scheduling pass from `backend/` since it doesn't apply for either of our supported platforms.
+xclerc is working on this, but maybe we should just delete the scheduling pass from `backend/` since it doesn't apply for either of our supported platforms.  Update: we are doing the deletion.
 
 - `0cdac0311f66e013e21647ce51b8714acfbf8b10 | merge PR12669 |` [Remove global state in asmcomp/schedgen](https://github.com/ocaml/ocaml//pull/12669) 
 
@@ -42,6 +42,9 @@ xclerc is working on this.
 
 mshinwell has made the flambda2 and Cmm changes for this.
 Currently on the `mshinwell/merge-5.2` branch on flambda-backend.
+
+
+PR merged.
 
 - `08276afddb09dfe2d771bf1a70a2222165e9f6fb | non-merge     |` [Support 16-bit floating-point numbers as elements of bigarrays (#10775)](https://github.com/ocaml/ocaml//commit/08276afddb09dfe2d771bf1a70a2222165e9f6fb) 
 
