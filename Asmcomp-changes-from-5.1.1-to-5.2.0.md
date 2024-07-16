@@ -79,6 +79,10 @@ mshinwell has done `Asmpackager` and Flambda 2 changes required for this.  mshin
 
 - `bde2dd692a1973f3fcbde4840c8f747b033e3a28 | non-merge     |` [Refactor the computation of stack frame parameters (#12242)](https://github.com/ocaml/ocaml//commit/bde2dd692a1973f3fcbde4840c8f747b033e3a28)
 
+given the ongoing work on the port of selection to CFG, it seems better to delay the port of this change
+
+we should also consider the interactions with the stack checks, in particular whether we should handle frames and checks through the same module
+
 
 ### arm64 backend
 
