@@ -20,7 +20,7 @@ xclerc is working on this.  PR merged.
 
 ### Scheduling refactoring (https://github.com/ocaml-flambda/flambda-backend/pull/2774)
 
-xclerc is working on this, but maybe we should just delete the scheduling pass from `backend/` since it doesn't apply for either of our supported platforms.  Update: we are doing the deletion.
+xclerc is working on this, but maybe we should just delete the scheduling pass from `backend/` since it doesn't apply for either of our supported platforms.  Update: we are doing the deletion (https://github.com/ocaml-flambda/flambda-backend/pull/2789).
 
 - `0cdac0311f66e013e21647ce51b8714acfbf8b10 | merge PR12669 |` [Remove global state in asmcomp/schedgen](https://github.com/ocaml/ocaml//pull/12669) 
 
