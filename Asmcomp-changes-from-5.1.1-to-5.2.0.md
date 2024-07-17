@@ -12,26 +12,11 @@ xclerc is working on this, but maybe should hand over to frontend devs.
 
 - - `42035d062c712a3530766cc63efb277514d46af3 | non-merge     |` [Extend [@untagged] external attribute to all immediate types](https://github.com/ocaml/ocaml//commit/42035d062c712a3530766cc63efb277514d46af3) 
 
-### Use tabs in generated asm (https://github.com/ocaml-flambda/flambda-backend/pull/2775)
-
-xclerc is working on this.  PR merged.
-
-- `e3c59ebd906c61e70e69343d1998090940c822a7 | non-merge     |` [asmcomp/*/emit.mlp: use tabs in generated asm where appropriate (#12607)](https://github.com/ocaml/ocaml//commit/e3c59ebd906c61e70e69343d1998090940c822a7)  
-
 ### Scheduling refactoring (https://github.com/ocaml-flambda/flambda-backend/pull/2774)
 
 xclerc is working on this, but maybe we should just delete the scheduling pass from `backend/` since it doesn't apply for either of our supported platforms.  Update: we are doing the deletion (https://github.com/ocaml-flambda/flambda-backend/pull/2789).
 
 - `0cdac0311f66e013e21647ce51b8714acfbf8b10 | merge PR12669 |` [Remove global state in asmcomp/schedgen](https://github.com/ocaml/ocaml//pull/12669) 
-
-### Atomic loads (https://github.com/ocaml-flambda/flambda-backend/pull/2773)
-
-xclerc is working on this.
-PR merged.
-
-- `3e326faa968a54425f8a76b3f6a5cb1561f15ae3 | merge PR12856 |` [Fix CSE across atomic loads again](https://github.com/ocaml/ocaml//pull/12856) 
-- `0c963ceb4d02ea4b01aacf2c30dfdc9d61f28e6a | merge PR12715 |` [disable CSE for atomic loads](https://github.com/ocaml/ocaml//pull/12715)  
-- `8d1af245ef46e40652be4509f03ab600405aef63 | non-merge     |` [Instruction scheduling: do not reorder atomic loads (#12248)](https://github.com/ocaml/ocaml//commit/8d1af245ef46e40652be4509f03ab600405aef63)
 
 ### ThreadSanitizer (https://github.com/ocaml-flambda/flambda-backend/pull/2769)
 
@@ -39,16 +24,6 @@ xclerc is working on this.
 
 - `c717b6b47e8308c6ba7037590ac92bc81b53f9e5 | merge PR12114 |` [Add ThreadSanitizer support](https://github.com/ocaml/ocaml//pull/12114)  
 - `bd1fb55edb511bc32a07e0301ca9e13b20b6ef6e | merge PR12634 |` [Simplify TSan backtrace bookkeeping upon raise](https://github.com/ocaml/ocaml//pull/12634)
-
-### 16-bit floats in bigarrays
-
-mshinwell has made the flambda2 and Cmm changes for this.
-Currently on the `mshinwell/merge-5.2` branch on flambda-backend.
-
-
-PR merged.
-
-- `08276afddb09dfe2d771bf1a70a2222165e9f6fb | non-merge     |` [Support 16-bit floating-point numbers as elements of bigarrays (#10775)](https://github.com/ocaml/ocaml//commit/08276afddb09dfe2d771bf1a70a2222165e9f6fb) 
 
 ### Make the module separator used in symbol names configurable
 
@@ -75,6 +50,34 @@ Currently on the `mshinwell/merge-5.2` branch on flambda-backend.
 mshinwell has done `Asmpackager` and Flambda 2 changes required for this.  mshinwell will also deal with `Compilenv`.  That just leaves three files in `backend/` by the look of it.
 
 - `06de6bc73ffaf95b7cfee898dce649e50a490391 | merge PR12210 |` [compiler messages: a semantic tag for quoting inline code](https://github.com/ocaml/ocaml//pull/12210)  
+
+
+## Merged
+
+### Use tabs in generated asm (https://github.com/ocaml-flambda/flambda-backend/pull/2775)
+
+xclerc is working on this.  PR merged.
+
+- `e3c59ebd906c61e70e69343d1998090940c822a7 | non-merge     |` [asmcomp/*/emit.mlp: use tabs in generated asm where appropriate (#12607)](https://github.com/ocaml/ocaml//commit/e3c59ebd906c61e70e69343d1998090940c822a7)  
+
+### Atomic loads (https://github.com/ocaml-flambda/flambda-backend/pull/2773)
+
+xclerc is working on this.
+PR merged.
+
+- `3e326faa968a54425f8a76b3f6a5cb1561f15ae3 | merge PR12856 |` [Fix CSE across atomic loads again](https://github.com/ocaml/ocaml//pull/12856) 
+- `0c963ceb4d02ea4b01aacf2c30dfdc9d61f28e6a | merge PR12715 |` [disable CSE for atomic loads](https://github.com/ocaml/ocaml//pull/12715)  
+- `8d1af245ef46e40652be4509f03ab600405aef63 | non-merge     |` [Instruction scheduling: do not reorder atomic loads (#12248)](https://github.com/ocaml/ocaml//commit/8d1af245ef46e40652be4509f03ab600405aef63)
+
+### 16-bit floats in bigarrays
+
+mshinwell has made the flambda2 and Cmm changes for this.
+Currently on the `mshinwell/merge-5.2` branch on flambda-backend.
+
+
+PR merged.
+
+- `08276afddb09dfe2d771bf1a70a2222165e9f6fb | non-merge     |` [Support 16-bit floating-point numbers as elements of bigarrays (#10775)](https://github.com/ocaml/ocaml//commit/08276afddb09dfe2d771bf1a70a2222165e9f6fb) 
 
 
 ## To do later
