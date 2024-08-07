@@ -18,6 +18,7 @@ N.B. Some of these may already have been cherry-picked to the 5.2 branch, mshinw
 12908: Fix overflow in ocamllex's table backend
 13047: Add Sys.poll_actions to run pending runtime actions
 12911: Consistent domain count when domain creation fails
+13085: Fix some messages emitted by the verbose option.
 ```
 
 ### Plus some arm64-only fixes to backport
@@ -62,7 +63,6 @@ N.B. Some of these may already have been cherry-picked to the 5.2 branch, mshinw
 13107: Improve robustness of statmemprof testsuite
 13093: Allow building with clang-cl
 13003: runtime/array.c: rename make-array functions
-13085: Fix some messages emitted by the verbose option.
 13081: C fixes for Windows
 13080: Harden `gen_primitives.sh` to cope with Windows sort utility
 13077: Document BT condition variable signalling
