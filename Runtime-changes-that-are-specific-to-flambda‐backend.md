@@ -18,6 +18,8 @@
 
 * No-stack-checks
 
+* Integration of effects and locals (not yet merged)
+
 ## Multi-domain
 
 * New safepoints strategy (not yet merged)
