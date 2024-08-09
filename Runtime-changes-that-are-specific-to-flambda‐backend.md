@@ -2,11 +2,11 @@
 
 * Locals (stack allocation)
 
-* Support for registering closures in caml_globals (needed by Flambda 2)
-
-* Mixed blocks
+* Mixed blocks (including new size macros)
 
 * Unboxed values in closures
+
+* Support for registering closures in `caml_globals` (needed by Flambda 2)
 
 * Long frames
 
@@ -38,8 +38,12 @@
 
 * SIMD runtime support e.g. for array operations
 
+* Various other array / boxed number primitives
+
 * Improved implementation of reachable words algorithm (c.f. `Obj.reachable_words`)
 
-* Fixes for timestamp printing
-
 * Flambda 2 invalid trap
+
+* Compression in `Marshal` is not supported (to avoid a `zlib` dependency)
+
+* Various minor bug fixes (e.g. timestamp printing)
