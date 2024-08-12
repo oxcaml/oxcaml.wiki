@@ -1,5 +1,7 @@
 ## GC
 
+(See below for Flambda 2-specific GC changes.)
+
 ### Support for new language features
 
 * Locals (stack allocation)
@@ -9,8 +11,6 @@
 * Unboxed values in closures
 
 ### Other features
-
-* Support for registering closures in `caml_globals` (*needed by Flambda 2*)
 
 * Long frames
 
@@ -46,9 +46,13 @@
 
 * Fix `caml_gc_compaction` in the 5 runtime to run finalizers (PR2135) (should now be fixed upstream)
 
-## Exceptions
+## Flambda 2
 
-* Asynchronous exception handling via `Sys.with_async_exns` (*needed by Flambda 2*)
+* Support for registering closures in `caml_globals`
+
+* Asynchronous exception handling via `Sys.with_async_exns`
+
+* Flambda 2 invalid trap
 
 ## Effects
 
@@ -83,8 +87,6 @@
 ## Misc features
 
 * Improved implementation of reachable words algorithm (c.f. `Obj.reachable_words`) for retainer profiling
-
-* Flambda 2 invalid trap
 
 * Atomic printing of GC logs (PR2874)
 
