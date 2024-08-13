@@ -18,6 +18,8 @@
 
 * Allocate pools for the shared heap in batches rather than one at a time (PR2248)
 
+* Mark delay (K=1) (PR2348)
+
 ### Misc small features
 
 * Add some checks that the minor GC does not recurse (PR1743, PR2075 and PR2098)
