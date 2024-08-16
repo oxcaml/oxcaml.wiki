@@ -1,24 +1,11 @@
 ## To backport
 
-N.B. Some of these may already have been cherry-picked to the 5.2 branch, mshinwell will go through this list again.
-
 ```
 12579: OS-based Synchronisation for Stop-the-World Sections
 13188: unix: move Int_val outside blocking section
 13086: Fix spurious major GC slices.
-13094: Fix undefined behavior of left-shifting a negative number
 13052: Make caml_max_stack_wsize atomic to avoid a data race
-12860: Fix assertion in caml_ephe_clean
-12882: Execute preemptive systhread switching as a delayed pending action
-12969: Fix a data race in `caml_darken_cont`
-12894: Fix datarace between oldify and allocation
-12934: Fix data race between marking and sweeping
-12855: Do not fail too hard in domain_thread_func
-12906: Fix data race in scan_native_globals
-12908: Fix overflow in ocamllex's table backend
 13047: Add Sys.poll_actions to run pending runtime actions
-12911: Consistent domain count when domain creation fails
-13085: Fix some messages emitted by the verbose option.
 13299: Simplify memprof internals by removing "global" param
 13344: Make caml_failed_assert friendlier to debuggers
 ```
