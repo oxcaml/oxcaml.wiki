@@ -21,6 +21,7 @@
 
 ## To skip
 
+It is possible some of these were already cherry-picked to 5.2.0 anyway upstream.
 ```
 13271: Add CFI expressions for RISC-V stack switch between C and OCaml.
 13252: [bytecode runtime] Rework fixed register assignments on m68k
