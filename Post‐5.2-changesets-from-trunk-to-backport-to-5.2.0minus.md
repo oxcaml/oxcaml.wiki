@@ -1,7 +1,7 @@
 ## To backport
 
 ```
-12579: OS-based Synchronisation for Stop-the-World Sections
+12579: OS-based Synchronisation for Stop-the-World Sections (+ dependencies)
 13188: unix: move Int_val outside blocking section
 13086: Fix spurious major GC slices.
 13052: Make caml_max_stack_wsize atomic to avoid a data race
