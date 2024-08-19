@@ -12,7 +12,7 @@
 
 ### Plus some arm64-only fixes to backport
 ```
-6964d3a90f84402ed6066fb1821679435e063067 (no PR)
+13207: [runtime] Stricter exn_handler processing
 13079: Save and restore frame pointer across Iextcall on ARM64
 13261: Restore GDB backtrace on Linux
 13241: Add CFI_SIGNAL_FRAME to ARM64 and RiscV runtimes.
