@@ -8,6 +8,7 @@
 13047: Add Sys.poll_actions to run pending runtime actions
 13299: Simplify memprof internals by removing "global" param
 13344: Make caml_failed_assert friendlier to debuggers
+13063: Add caml_plat_lock_non_blocking & compatiblity between sync.h and platform.h (required by PR12579)
 ```
 
 ### Plus some arm64-only fixes to backport
@@ -42,7 +43,6 @@ It is possible some of these were already cherry-picked to 5.2.0 anyway upstream
 13033: spring runtime assembly cleaning
 13102: runtime/array.c: blitting from flat to non-flat is not supported
 12309: Add effect syntax
-13063: Add caml_plat_lock_non_blocking & compatiblity between sync.h and platform.h
 13134: We depend on <stdint.h> absolutely, not conditionally.
 13137: Remove obsolete `SHRINKED_GNUC` macro check
 13103: FreeBSD amd64: emit .note.GNU-stack same as on Linux
