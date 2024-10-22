@@ -40,3 +40,7 @@ We may add empty commits with the previous log entries in due course.
 A fair number of files that we don’t build have been removed e.g. for Closure, Flambda 1 and the majority of the upstream `asmcomp/` directory.  This will reduce inconvenience in fuzzy find-file operations and avoid accidental wasted time resolving conflicts or applying diffs.
 
 Merges with upstream should be done so as to keep these files deleted.
+
+## Last pre-pivot-root revision
+
+The last revision before this change is tagged as `pre-pivot-root`.
