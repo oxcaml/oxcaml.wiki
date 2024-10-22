@@ -1,5 +1,3 @@
-# flambda-backend pivot-root (2024-10-22)
-
 ## What has changed?
 
 The flambda-backend repo **now looks like an upstream [ocaml/ocaml](https://github.com/ocaml/ocaml) repo**.  In particular the `ocaml/` subfolder has been removed and its contents are now at the root.
