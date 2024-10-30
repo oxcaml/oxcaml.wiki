@@ -1,4 +1,4 @@
-Primitives that allocate in Lambda will be equipped with uniqueness information, c.f. [this PR](https://github.com/anfelor/flambda-backend/pull/1/):
+Primitives that allocate in Lambda will be equipped with uniqueness information, c.f. [this PR](https://github.com/ocaml-flambda/flambda-backend/pull/3116):
 ```
 type uniqueness_mode = private
   | Alloc_unique (* Might be reused *)
