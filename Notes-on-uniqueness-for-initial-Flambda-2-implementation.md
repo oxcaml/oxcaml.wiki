@@ -30,6 +30,7 @@ let update (y [@unique]) n =
 
 let f (x [@unique]) =
   let z = update x 42 in
+  (* conversion from unique to aliased happens here *)
   let field = get_field z in
   field
 ```
