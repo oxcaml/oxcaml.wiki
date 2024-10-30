@@ -52,3 +52,21 @@ let f (x [@unique]) =
 the `get_field` must not be moved. But since the `get_field` comes from an aliased read its original annotation is not sufficient to know that it can't be moved. 
 
 mshinwell: the idea is that the set_field here would be one of the overwriting primitives, and this would be a full barrier.
+
+#### Borrowing (ncourant)
+
+```
+type t = { field : int }
+
+let make_copy (x [@local aliased]) = { field = x.field }
+
+let update (y [@unique]) n =
+  { y with field = n } (* Unique magical update *)
+
+let f (x [@unique]) =
+  let y = make_copy &x in
+  let z = update x 42 in
+  (y.field, z.field)
+```
+
+In `make_copy`, `x` is `local aliased` so the read is taken as immutable; `{ field = x.field }` will then be optimized by returning `x`, but this breaks uniqueness!
