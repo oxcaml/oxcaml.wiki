@@ -18,7 +18,7 @@ During Cmm translation, the reuse primitives will be treated as full barriers, i
 
 The type checker should mark the minimum number of things as being unique, otherwise degradation of optimization is likely to be widespread.
 
-#### Conversion from unique to aliased
+#### Conversion from unique to aliased (pchambart)
 
 ```
 type t = { field : int }
@@ -50,3 +50,5 @@ let f (x [@unique]) =
   field
 ```
 the `get_field` must not be moved. But since the `get_field` comes from an aliased read its original annotation is not sufficient to know that it can't be moved. 
+
+mshinwell: the idea is that the set_field here would be one of the overwriting primitives, and this would be a full barrier.
