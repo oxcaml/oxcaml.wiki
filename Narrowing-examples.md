@@ -1,3 +1,7 @@
+### For loops and array length
+
+Narrowing in recursive continuations should be sufficient to know that the array field access is safe.
+
 ```ocaml
 let sum a =
   let s = ref 0 in
@@ -7,9 +11,43 @@ let sum a =
   !s
 ```
 
+### Loop invariants
 
-=======
-* Seq (ncourant)
+```ocaml
+
+type t = A of int * int | B
+
+let stuff a =
+  let s = ref (A (a, a)) in
+  for i = 0 to a do
+    match !s with
+    | B -> assert false
+    | A (x, y) ->
+      let n = x + y in
+      s := A (n, n)
+  done;
+  !s
+```
+
+In that case narrowing is sufficient to know that we are in the tuple (A) case of s.
+
+Note that it would not be the case for this one:
+```
+let stuff a =
+  let s = ref (A (a, a)) in
+  for i = 0 to a do
+    match !s with
+    | B -> assert false
+    | A (x, y) ->
+      let n = x + y in
+      if Random.bool () then
+        s := A (n, n)
+  done;
+  !s
+```
+
+
+### Seq (ncourant)
 
 ```ocaml
 external (+) : int -> int -> int = "%addint"
