@@ -67,9 +67,6 @@ let foo () =
 
 let bar () =
   sum (Seq.mapi (fun[@inline] i x -> i * x) (ints 0 11))
-
-let foobar () =
-  sum (Seq.mapi (fun[@inline] i x -> i * x) (Seq.filter (fun i -> i > 5) (ints 0 11)))
 ```
 
-Currently, with `-O3`, `foo` and `bar` do not contain any allocations, but `foobar` does.
+Currently, with `-O3`, `foo` does not contain any allocations, but `bar` does.
