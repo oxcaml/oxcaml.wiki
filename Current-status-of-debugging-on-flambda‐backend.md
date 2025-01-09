@@ -48,6 +48,7 @@ but needs checking.  Footnote numbers are explained below the table.
 |                                                            |      |         |       |        |         |      |
 | Evaluate a simple OCaml expression                         |      |         |       |        | kinda   |      |
 | Evaluate an arbitrary OCaml expression                     |      |         |       |        |         | x    |
+| Use OCaml expressions as break/watchpoint conditions       |      |         |       |        |         |      |
 |                                                            |      |         |       |        |         |      |
 | Rebuild optimized-out values so they can be shown          |      |         |       |        | x       |      |
 | Extend live ranges so more variables can be seen           |      |         | x     |        |         |      |
