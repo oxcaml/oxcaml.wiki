@@ -1,4 +1,5 @@
-This is a list of things in our compiler that cause a file that builds in the upstream compiler to fail in our compiler.
+This is a list of things in our compiler that cause a file that builds in the upstream compiler to fail in our compiler. We plan to guard those behaviors behind compiler flags to make our compiler upstream-compatible by default.
+
 # Modes
 - `module type of M` zaps modalities in M to the strongest. If this module type is later used to constrain another module (containing values of weaker modalities), error will occur. This is bad code style and should be fixed by spelling out the correct module type of the other module.
 
