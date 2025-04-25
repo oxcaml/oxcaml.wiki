@@ -25,4 +25,5 @@ module N : module type of M = struct
 end 
 ```
 
-- `mli`-less files are zapped to strongest modalities and will cause similar issues.  
+- `mli`-less files are zapped to strongest modalities and will cause similar issues. 
+- The inferred interface printed by the compiler when passed `-i` are not affected: it tries to avoid printing modalities if possible.
