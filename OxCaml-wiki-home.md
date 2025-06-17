@@ -1,4 +1,4 @@
-# Welcome to the flambda-backend wiki!
+# Welcome to the OxCaml wiki!
 
 ## OCaml 5.2 merge
 
