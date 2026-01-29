@@ -27,7 +27,7 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `8bf61a7 | merge PR13453 | later     |` [Typos](https://github.com/ocaml/ocaml//pull/13453)  
 `143706d | merge PR13449 | later     |` [cmm: stricter computation of boxed number kinds](https://github.com/ocaml/ocaml//pull/13449)  
 `dae3b65 | non-merge     | skip      |` [Don't use r12 to pass size to caml_call_realloc_stack (#13410)](https://github.com/ocaml/ocaml//commit/dae3b659e8ef27ae61ec0b62cfd768b73b52816a)  
-`d74fe12 | merge PR13396 | now       |` [[refactoring] Simplify the Patomic_load primitive by dropping immediate information](https://github.com/ocaml/ocaml//pull/13396)  
+`d74fe12 | merge PR13396 | skip      |` [[refactoring] Simplify the Patomic_load primitive by dropping immediate information](https://github.com/ocaml/ocaml//pull/13396)  
 `6475f63 | merge PR13397 | now       |` [[refactor] simplify the definition of atomic functions](https://github.com/ocaml/ocaml//pull/13397)  
 `55ee0e0 | merge PR13392 | later     |` [Fix a few bugs in instr_size on arm64](https://github.com/ocaml/ocaml//pull/13392)  
 `fb010ad | non-merge     | now       |` [Format_doc: preserve the type of Foo.report_error, add Foo.report_error_doc (#13311)](https://github.com/ocaml/ocaml//commit/fb010ad9da2db7cb94a33aa44d1739da1dbd60a3)  
