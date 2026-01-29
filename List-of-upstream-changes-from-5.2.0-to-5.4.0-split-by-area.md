@@ -6,7 +6,7 @@
 
 Classification: `now` = must do during upgrade, `later` = can do later, `skip` = only if needed
 
-`411679d | non-merge     | now       |` [Merge branch 'atomic_fields_11-5.4' into 5.4](https://github.com/ocaml/ocaml//commit/411679d2e21e44f148deb1b3ff12355266fe26a0)  
+`411679d | non-merge     | done       |` [Merge branch 'atomic_fields_11-5.4' into 5.4](https://github.com/ocaml/ocaml//commit/411679d2e21e44f148deb1b3ff12355266fe26a0)  
 `a9f9c84 | merge PR13673 | now       |` [#13669: use compilation unit name in dependency check for the native linker](https://github.com/ocaml/ocaml//pull/13673)  
 `fb010ad | non-merge     | now       |` [Format_doc: preserve the type of Foo.report_error, add Foo.report_error_doc (#13311)](https://github.com/ocaml/ocaml//commit/fb010ad9da2db7cb94a33aa44d1739da1dbd60a3)  
 `1b09b92 | merge PR13169 | now       |` [A document type for error messages](https://github.com/ocaml/ocaml//pull/13169)  
