@@ -179,15 +179,15 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 ## middle_end
 Classification: `now` = must do during upgrade, `later` = can do later, `skip` = only if needed
 
-`46c7582 | non-merge     | later     |` [symbol names: revert to using `$` only on macOS and Windows (#14143)](https://github.com/ocaml/ocaml//commit/46c7582adac0ae6f87c319f5fb07e151f25aed8c)  
+`46c7582 | non-merge     | skip      |` [symbol names: revert to using `$` only on macOS and Windows (#14143)](https://github.com/ocaml/ocaml//commit/46c7582adac0ae6f87c319f5fb07e151f25aed8c)  
 `895f2ae | non-merge     | skip      |` [Enforce evaluation order for generic applications in Closure (#13882)](https://github.com/ocaml/ocaml//commit/895f2aed91d783c5665dc772a8a48652278a688b)  
 `979ce41 | non-merge     | now       |` [Use a dedicated primitive for Lazy blocks (#13867)](https://github.com/ocaml/ocaml//commit/979ce41050ddaf772cd1f372b571b924d35a4325)  
 `8fe740d | non-merge     | skip      |` [Allow unboxing of static catch parameters with flambda (#13758)](https://github.com/ocaml/ocaml//commit/8fe740dd1c5b4d5496a9b0f9ed38755036ed13a9)  
 `c18466e | merge PR13526 | skip      |` [Simplify the build of cross compilers](https://github.com/ocaml/ocaml//pull/13526)  
-`703ba8e | merge PR13050 | later     |` [Use '$' instead of '.' to separate module from identifiers in symbols](https://github.com/ocaml/ocaml//pull/13050)  
+`703ba8e | merge PR13050 | skip      |` [Use '$' instead of '.' to separate module from identifiers in symbols](https://github.com/ocaml/ocaml//pull/13050)  
 `8bf61a7 | merge PR13453 | later     |` [Typos](https://github.com/ocaml/ocaml//pull/13453)  
-`d74fe12 | merge PR13396 | now       |` [[refactoring] Simplify the Patomic_load primitive by dropping immediate information](https://github.com/ocaml/ocaml//pull/13396)  
-`6475f63 | merge PR13397 | now       |` [[refactor] simplify the definition of atomic functions](https://github.com/ocaml/ocaml//pull/13397)  
+`d74fe12 | merge PR13396 | skip      |` [[refactoring] Simplify the Patomic_load primitive by dropping immediate information](https://github.com/ocaml/ocaml//pull/13396)  
+`6475f63 | merge PR13397 | skip      |` [[refactor] simplify the definition of atomic functions](https://github.com/ocaml/ocaml//pull/13397)  
 `fb010ad | non-merge     | now       |` [Format_doc: preserve the type of Foo.report_error, add Foo.report_error_doc (#13311)](https://github.com/ocaml/ocaml//commit/fb010ad9da2db7cb94a33aa44d1739da1dbd60a3)  
 `1b09b92 | merge PR13169 | now       |` [A document type for error messages](https://github.com/ocaml/ocaml//pull/13169)  
 `4e3c1db | merge PR12309 | now       |` [Add effect syntax](https://github.com/ocaml/ocaml//pull/12309)  
