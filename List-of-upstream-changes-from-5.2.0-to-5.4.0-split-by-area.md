@@ -6,9 +6,16 @@
 
 Classification: `now` = must do during upgrade, `later` = can do later, `skip` = only if needed
 
+`411679d | non-merge     | now       |` [Merge branch 'atomic_fields_11-5.4' into 5.4](https://github.com/ocaml/ocaml//commit/411679d2e21e44f148deb1b3ff12355266fe26a0)  
+`a9f9c84 | merge PR13673 | now       |` [#13669: use compilation unit name in dependency check for the native linker](https://github.com/ocaml/ocaml//pull/13673)  
+`fb010ad | non-merge     | now       |` [Format_doc: preserve the type of Foo.report_error, add Foo.report_error_doc (#13311)](https://github.com/ocaml/ocaml//commit/fb010ad9da2db7cb94a33aa44d1739da1dbd60a3)  
+`1b09b92 | merge PR13169 | now       |` [A document type for error messages](https://github.com/ocaml/ocaml//pull/13169)  
+`d0ac496 | merge PR13003 | now       |` [runtime/array.c: rename make-array functions](https://github.com/ocaml/ocaml//pull/13003)  
+`bc0bda9 | merge PR13047 | now       |` [Add Sys.poll_actions to run pending runtime actions](https://github.com/ocaml/ocaml//pull/13047)  
+`1680bfe | merge PR12084 | now       |` [Check link order when creating archive and when using ocamlopt ](https://github.com/ocaml/ocaml//pull/12084)  
+
 `46c7582 | non-merge     | skip      |` [symbol names: revert to using `$` only on macOS and Windows (#14143)](https://github.com/ocaml/ocaml//commit/46c7582adac0ae6f87c319f5fb07e151f25aed8c)  
 `e5a0e1b | merge PR14074 | later     |` [Emit `stlr` instead of `dmb ishld; str` for stores on Apple Silicon macOS](https://github.com/ocaml/ocaml//pull/14074)  
-`411679d | non-merge     | now       |` [Merge branch 'atomic_fields_11-5.4' into 5.4](https://github.com/ocaml/ocaml//commit/411679d2e21e44f148deb1b3ff12355266fe26a0)  
 `979ce41 | non-merge     | done      |` [Use a dedicated primitive for Lazy blocks (#13867)](https://github.com/ocaml/ocaml//commit/979ce41050ddaf772cd1f372b571b924d35a4325)  
 `6332880 | merge PR13878 | later     |` [Track mutability of Cmm variables](https://github.com/ocaml/ocaml//pull/13878)  
 `25265d7 | merge PR13807 | later     |` [Add support for unaligned accesses on arm64](https://github.com/ocaml/ocaml//pull/13807)  
@@ -16,7 +23,6 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `9e2faaa | non-merge     | skip      |` [Fix under-estimated Lcondbranch instruction size](https://github.com/ocaml/ocaml//commit/9e2faaa7f83f7db64fc7b7d9cd9d722589b8a3da)  
 `ecaaf78 | merge PR13735 | later     |` [Follow the behaviour of the C compiler for the `.size` and `.type` directives and the `.note.GNU-stack` section](https://github.com/ocaml/ocaml//pull/13735)  
 `930d7e2 | merge PR13667 | later     |` [instr_size fixes for arm64](https://github.com/ocaml/ocaml//pull/13667)  
-`a9f9c84 | merge PR13673 | now       |` [#13669: use compilation unit name in dependency check for the native linker](https://github.com/ocaml/ocaml//pull/13673)  
 `51622f4 | merge PR13672 | later     |` [Avoid register stall on conversion instructions on amd64](https://github.com/ocaml/ocaml//pull/13672)  
 `061adb7 | merge PR13607 | skip      |` [[riscv] Fix CFA annotation](https://github.com/ocaml/ocaml//pull/13607)   
 `1ad1804 | merge PR13595 | later     |` [Use correct CFA register on ARM64](https://github.com/ocaml/ocaml//pull/13595)  
@@ -30,19 +36,15 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `d74fe12 | merge PR13396 | skip      |` [[refactoring] Simplify the Patomic_load primitive by dropping immediate information](https://github.com/ocaml/ocaml//pull/13396)  
 `6475f63 | merge PR13397 | skip      |` [[refactor] simplify the definition of atomic functions](https://github.com/ocaml/ocaml//pull/13397)  
 `55ee0e0 | merge PR13392 | later     |` [Fix a few bugs in instr_size on arm64](https://github.com/ocaml/ocaml//pull/13392)  
-`fb010ad | non-merge     | now       |` [Format_doc: preserve the type of Foo.report_error, add Foo.report_error_doc (#13311)](https://github.com/ocaml/ocaml//commit/fb010ad9da2db7cb94a33aa44d1739da1dbd60a3)  
 `cd7bf78 | non-merge     | skip      |` [Ignore Clflags.pic_code, never set on riscv64. (#13266)](https://github.com/ocaml/ocaml//commit/cd7bf7845ed5db8bfbf373b7995556b5c437f407)  
 `44d9b93 | non-merge     | skip      |` [Use Clflags.pic_code instead of an internal variable. (#13265)](https://github.com/ocaml/ocaml//commit/44d9b93af5405f09aacaa32b1e5d132f94f7cd86)  
 `93263f9 | merge PR13251 | later     |` [Register error printer in Emitaux](https://github.com/ocaml/ocaml//pull/13251)  
 `b5cc86e | merge PR13221 | skip      |` [[power] more accurate instruction sizes for branch relaxation](https://github.com/ocaml/ocaml//pull/13221)  
-`1b09b92 | merge PR13169 | now       |` [A document type for error messages](https://github.com/ocaml/ocaml//pull/13169)  
 `8a3dc3d | merge PR13194 | later     |` [arm64: use pair load/store instructions when operating on trap handlers.](https://github.com/ocaml/ocaml//pull/13194)  
 `e663755 | merge PR13015 | later     |` [arm64: emit floating-point literals in .rodata on ELF platforms](https://github.com/ocaml/ocaml//pull/13015)  
 `4e3c1db | merge PR12309 | done      |` [Add effect syntax](https://github.com/ocaml/ocaml//pull/12309)  
 `73463a0 | non-merge     | later     |` [FreeBSD amd64: emit .note.GNU-stack same as on Linux (#13103)](https://github.com/ocaml/ocaml//commit/73463a05559ec699f7058082d194c4395f5eddbc)  
-`d0ac496 | merge PR13003 | now       |` [runtime/array.c: rename make-array functions](https://github.com/ocaml/ocaml//pull/13003)  
 `c39c3f9 | merge PR13079 | later     |` [Save and restore frame pointer across Iextcall on ARM64](https://github.com/ocaml/ocaml//pull/13079)  
-`bc0bda9 | merge PR13047 | now       |` [Add Sys.poll_actions to run pending runtime actions](https://github.com/ocaml/ocaml//pull/13047)  
 `1f3c26c | non-merge     | skip      |` [Remove unused Arch.num_args_addressing (#13060)](https://github.com/ocaml/ocaml//commit/1f3c26c89b87d9c610699253b605b3fbace2f070)  
 `ac5a3d7 | merge PR13044 | later     |` [Remove small OCaml3 leftovers](https://github.com/ocaml/ocaml//pull/13044)  
 `2e2b17d | merge PR12954 | skip      |` [Restore the MSVC port of OCaml](https://github.com/ocaml/ocaml//pull/12954)  
@@ -53,7 +55,6 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `7f3ecc8 | non-merge     | later     |` [Fixing typos (#12955)](https://github.com/ocaml/ocaml//commit/7f3ecc86e7d982dbef8fddcf9d744c1eb5d9f014)  
 `993a7e8 | non-merge     | skip      |` [ThreadSanitizer support for Risc-V (#12907)](https://github.com/ocaml/ocaml//commit/993a7e8c2153b50315eef635e5772bade1d13970)  
 `d6b7459 | non-merge     | done      |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/d6b7459a486d13a6a8bd8b856c8d88c48b7dd710)  
-`1680bfe | merge PR12084 | now       |` [Check link order when creating archive and when using ocamlopt ](https://github.com/ocaml/ocaml//pull/12084)  
 `42ece63 | merge PR12914 | skip      |` [s390x: allow builds with llvm/clang](https://github.com/ocaml/ocaml//pull/12914)  
 `03ddea4 | merge PR12890 | skip      |` [arm64 backend: tweak specific_operation names](https://github.com/ocaml/ocaml//pull/12890)  
 `857f8ea | merge PR12810 | skip      |` [ThreadSanitizer support for arm64](https://github.com/ocaml/ocaml//pull/12810)
@@ -179,6 +180,10 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 ## middle_end
 Classification: `now` = must do during upgrade, `later` = can do later, `skip` = only if needed
 
+`fb010ad | non-merge     | now       |` [Format_doc: preserve the type of Foo.report_error, add Foo.report_error_doc (#13311)](https://github.com/ocaml/ocaml//commit/fb010ad9da2db7cb94a33aa44d1739da1dbd60a3)  
+`1b09b92 | merge PR13169 | now       |` [A document type for error messages](https://github.com/ocaml/ocaml//pull/13169)  
+`bc0bda9 | merge PR13047 | now       |` [Add Sys.poll_actions to run pending runtime actions](https://github.com/ocaml/ocaml//pull/13047)  
+
 `46c7582 | non-merge     | skip      |` [symbol names: revert to using `$` only on macOS and Windows (#14143)](https://github.com/ocaml/ocaml//commit/46c7582adac0ae6f87c319f5fb07e151f25aed8c)  
 `895f2ae | non-merge     | skip      |` [Enforce evaluation order for generic applications in Closure (#13882)](https://github.com/ocaml/ocaml//commit/895f2aed91d783c5665dc772a8a48652278a688b)  
 `979ce41 | non-merge     | done      |` [Use a dedicated primitive for Lazy blocks (#13867)](https://github.com/ocaml/ocaml//commit/979ce41050ddaf772cd1f372b571b924d35a4325)  
@@ -188,11 +193,8 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `8bf61a7 | merge PR13453 | later     |` [Typos](https://github.com/ocaml/ocaml//pull/13453)  
 `d74fe12 | merge PR13396 | skip      |` [[refactoring] Simplify the Patomic_load primitive by dropping immediate information](https://github.com/ocaml/ocaml//pull/13396)  
 `6475f63 | merge PR13397 | skip      |` [[refactor] simplify the definition of atomic functions](https://github.com/ocaml/ocaml//pull/13397)  
-`fb010ad | non-merge     | now       |` [Format_doc: preserve the type of Foo.report_error, add Foo.report_error_doc (#13311)](https://github.com/ocaml/ocaml//commit/fb010ad9da2db7cb94a33aa44d1739da1dbd60a3)  
-`1b09b92 | merge PR13169 | now       |` [A document type for error messages](https://github.com/ocaml/ocaml//pull/13169)  
 `4e3c1db | merge PR12309 | done      |` [Add effect syntax](https://github.com/ocaml/ocaml//pull/12309)  
 `787b4fb | non-merge     | skip      |` [flambda: Improve transitive closure in invariant_params_in_recursion (#13150)](https://github.com/ocaml/ocaml//commit/787b4fbb5aaf3728de54ca240ba9ca0bf56ace60)  
-`bc0bda9 | merge PR13047 | now       |` [Add Sys.poll_actions to run pending runtime actions](https://github.com/ocaml/ocaml//pull/13047)  
 `d6b7459 | non-merge     | done      |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/d6b7459a486d13a6a8bd8b856c8d88c48b7dd710)  
 
 
