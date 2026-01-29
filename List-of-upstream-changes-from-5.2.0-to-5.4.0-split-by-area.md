@@ -193,7 +193,7 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `4e3c1db | merge PR12309 | now       |` [Add effect syntax](https://github.com/ocaml/ocaml//pull/12309)  
 `787b4fb | non-merge     | skip      |` [flambda: Improve transitive closure in invariant_params_in_recursion (#13150)](https://github.com/ocaml/ocaml//commit/787b4fbb5aaf3728de54ca240ba9ca0bf56ace60)  
 `bc0bda9 | merge PR13047 | now       |` [Add Sys.poll_actions to run pending runtime actions](https://github.com/ocaml/ocaml//pull/13047)  
-`d6b7459 | non-merge     | now       |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/d6b7459a486d13a6a8bd8b856c8d88c48b7dd710)  
+`d6b7459 | non-merge     | done      |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/d6b7459a486d13a6a8bd8b856c8d88c48b7dd710)  
 
 
 ## ocamltest
