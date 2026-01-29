@@ -6,11 +6,13 @@
 
 Classification: `now` = must do during upgrade, `later` = can do later, `skip` = only if needed
 
-`a9f9c84 | merge PR13673 | now       |` [#13669: use compilation unit name in dependency check for the native linker](https://github.com/ocaml/ocaml//pull/13673)  
+
 `fb010ad | non-merge     | now       |` [Format_doc: preserve the type of Foo.report_error, add Foo.report_error_doc (#13311)](https://github.com/ocaml/ocaml//commit/fb010ad9da2db7cb94a33aa44d1739da1dbd60a3)  
 `1b09b92 | merge PR13169 | now       |` [A document type for error messages](https://github.com/ocaml/ocaml//pull/13169)  
 `d0ac496 | merge PR13003 | now       |` [runtime/array.c: rename make-array functions](https://github.com/ocaml/ocaml//pull/13003)  
-`1680bfe | merge PR12084 | now/later |` [Check link order when creating archive and when using ocamlopt ](https://github.com/ocaml/ocaml//pull/12084)  
+
+`a9f9c84 | merge PR13673 | later     |` [#13669: use compilation unit name in dependency check for the native linker](https://github.com/ocaml/ocaml//pull/13673)  
+`1680bfe | merge PR12084 | later     |` [Check link order when creating archive and when using ocamlopt ](https://github.com/ocaml/ocaml//pull/12084)  
 
 `e5a0e1b | merge PR14074 | later     |` [Emit `stlr` instead of `dmb ishld; str` for stores on Apple Silicon macOS](https://github.com/ocaml/ocaml//pull/14074)  
 `6332880 | merge PR13878 | later     |` [Track mutability of Cmm variables](https://github.com/ocaml/ocaml//pull/13878)  
