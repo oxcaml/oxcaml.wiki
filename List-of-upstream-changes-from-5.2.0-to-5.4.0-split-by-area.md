@@ -10,7 +10,6 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `fb010ad | non-merge     | now       |` [Format_doc: preserve the type of Foo.report_error, add Foo.report_error_doc (#13311)](https://github.com/ocaml/ocaml//commit/fb010ad9da2db7cb94a33aa44d1739da1dbd60a3)  
 `1b09b92 | merge PR13169 | now       |` [A document type for error messages](https://github.com/ocaml/ocaml//pull/13169)  
 `d0ac496 | merge PR13003 | now       |` [runtime/array.c: rename make-array functions](https://github.com/ocaml/ocaml//pull/13003)  
-`bc0bda9 | merge PR13047 | now       |` [Add Sys.poll_actions to run pending runtime actions](https://github.com/ocaml/ocaml//pull/13047)  
 `1680bfe | merge PR12084 | now/later |` [Check link order when creating archive and when using ocamlopt ](https://github.com/ocaml/ocaml//pull/12084)  
 
 `e5a0e1b | merge PR14074 | later     |` [Emit `stlr` instead of `dmb ishld; str` for stores on Apple Silicon macOS](https://github.com/ocaml/ocaml//pull/14074)  
@@ -60,6 +59,7 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `979ce41 | non-merge     | done      |` [Use a dedicated primitive for Lazy blocks (#13867)](https://github.com/ocaml/ocaml//commit/979ce41050ddaf772cd1f372b571b924d35a4325)  
 `4e3c1db | merge PR12309 | done      |` [Add effect syntax](https://github.com/ocaml/ocaml//pull/12309)  
 `d6b7459 | non-merge     | done      |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/d6b7459a486d13a6a8bd8b856c8d88c48b7dd710)  
+`bc0bda9 | merge PR13047 | done      |` [Add Sys.poll_actions to run pending runtime actions](https://github.com/ocaml/ocaml//pull/13047)  
 
 
 ## bytecomp
