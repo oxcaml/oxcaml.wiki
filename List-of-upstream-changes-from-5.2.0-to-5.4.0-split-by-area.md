@@ -52,7 +52,7 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `5548338 | merge PR12876 | skip      |` [ThreadSanitizer support for POWER](https://github.com/ocaml/ocaml//pull/12876)  
 `7f3ecc8 | non-merge     | later     |` [Fixing typos (#12955)](https://github.com/ocaml/ocaml//commit/7f3ecc86e7d982dbef8fddcf9d744c1eb5d9f014)  
 `993a7e8 | non-merge     | skip      |` [ThreadSanitizer support for Risc-V (#12907)](https://github.com/ocaml/ocaml//commit/993a7e8c2153b50315eef635e5772bade1d13970)  
-`d6b7459 | non-merge     | now       |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/d6b7459a486d13a6a8bd8b856c8d88c48b7dd710)  
+`d6b7459 | non-merge     | done      |` [Compile recursive bindings in Lambda (#12596)](https://github.com/ocaml/ocaml//commit/d6b7459a486d13a6a8bd8b856c8d88c48b7dd710)  
 `1680bfe | merge PR12084 | now       |` [Check link order when creating archive and when using ocamlopt ](https://github.com/ocaml/ocaml//pull/12084)  
 `42ece63 | merge PR12914 | skip      |` [s390x: allow builds with llvm/clang](https://github.com/ocaml/ocaml//pull/12914)  
 `03ddea4 | merge PR12890 | skip      |` [arm64 backend: tweak specific_operation names](https://github.com/ocaml/ocaml//pull/12890)  
