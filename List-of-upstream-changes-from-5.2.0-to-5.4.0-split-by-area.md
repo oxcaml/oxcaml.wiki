@@ -6,7 +6,7 @@
 
 Classification: `now` = must do during upgrade, `later` = can do later, `skip` = only if needed
 
-`46c7582 | non-merge     | later     |` [symbol names: revert to using `$` only on macOS and Windows (#14143)](https://github.com/ocaml/ocaml//commit/46c7582adac0ae6f87c319f5fb07e151f25aed8c)  
+`46c7582 | non-merge     | skip      |` [symbol names: revert to using `$` only on macOS and Windows (#14143)](https://github.com/ocaml/ocaml//commit/46c7582adac0ae6f87c319f5fb07e151f25aed8c)  
 `e5a0e1b | merge PR14074 | later     |` [Emit `stlr` instead of `dmb ishld; str` for stores on Apple Silicon macOS](https://github.com/ocaml/ocaml//pull/14074)  
 `411679d | non-merge     | now       |` [Merge branch 'atomic_fields_11-5.4' into 5.4](https://github.com/ocaml/ocaml//commit/411679d2e21e44f148deb1b3ff12355266fe26a0)  
 `979ce41 | non-merge     | now       |` [Use a dedicated primitive for Lazy blocks (#13867)](https://github.com/ocaml/ocaml//commit/979ce41050ddaf772cd1f372b571b924d35a4325)  
@@ -20,7 +20,7 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `51622f4 | merge PR13672 | later     |` [Avoid register stall on conversion instructions on amd64](https://github.com/ocaml/ocaml//pull/13672)  
 `061adb7 | merge PR13607 | skip      |` [[riscv] Fix CFA annotation](https://github.com/ocaml/ocaml//pull/13607)   
 `1ad1804 | merge PR13595 | skip      |` [Use correct CFA register on ARM64](https://github.com/ocaml/ocaml//pull/13595)  
-`703ba8e | merge PR13050 | later     |` [Use '$' instead of '.' to separate module from identifiers in symbols](https://github.com/ocaml/ocaml//pull/13050)  
+`703ba8e | merge PR13050 | skip      |` [Use '$' instead of '.' to separate module from identifiers in symbols](https://github.com/ocaml/ocaml//pull/13050)  
 `f3d5df4 | merge PR13565 | later     |` [Less tagging in asmcomp-optimized switches](https://github.com/ocaml/ocaml//pull/13565)  
 `39f6aa6 | merge PR13500 | later     |` [Add frame pointers support for ARM64 on Linux and macOS](https://github.com/ocaml/ocaml//pull/13500)  
 `51a1781 | non-merge     | skip      |` [docs(asmcomp/riscv/NOTES.md): update deadlink (#13505)](https://github.com/ocaml/ocaml//commit/51a1781be2730f99ca33e4351d0cc5557b4c43cb)  
