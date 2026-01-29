@@ -9,7 +9,7 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `46c7582 | non-merge     | skip      |` [symbol names: revert to using `$` only on macOS and Windows (#14143)](https://github.com/ocaml/ocaml//commit/46c7582adac0ae6f87c319f5fb07e151f25aed8c)  
 `e5a0e1b | merge PR14074 | later     |` [Emit `stlr` instead of `dmb ishld; str` for stores on Apple Silicon macOS](https://github.com/ocaml/ocaml//pull/14074)  
 `411679d | non-merge     | now       |` [Merge branch 'atomic_fields_11-5.4' into 5.4](https://github.com/ocaml/ocaml//commit/411679d2e21e44f148deb1b3ff12355266fe26a0)  
-`979ce41 | non-merge     | now       |` [Use a dedicated primitive for Lazy blocks (#13867)](https://github.com/ocaml/ocaml//commit/979ce41050ddaf772cd1f372b571b924d35a4325)  
+`979ce41 | non-merge     | done      |` [Use a dedicated primitive for Lazy blocks (#13867)](https://github.com/ocaml/ocaml//commit/979ce41050ddaf772cd1f372b571b924d35a4325)  
 `6332880 | merge PR13878 | later     |` [Track mutability of Cmm variables](https://github.com/ocaml/ocaml//pull/13878)  
 `25265d7 | merge PR13807 | later     |` [Add support for unaligned accesses on arm64](https://github.com/ocaml/ocaml//pull/13807)  
 `8db7821 | merge PR13759 | later     |` [Propagate missing Cmm value kind](https://github.com/ocaml/ocaml//pull/13759)  
@@ -181,7 +181,7 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 
 `46c7582 | non-merge     | skip      |` [symbol names: revert to using `$` only on macOS and Windows (#14143)](https://github.com/ocaml/ocaml//commit/46c7582adac0ae6f87c319f5fb07e151f25aed8c)  
 `895f2ae | non-merge     | skip      |` [Enforce evaluation order for generic applications in Closure (#13882)](https://github.com/ocaml/ocaml//commit/895f2aed91d783c5665dc772a8a48652278a688b)  
-`979ce41 | non-merge     | now       |` [Use a dedicated primitive for Lazy blocks (#13867)](https://github.com/ocaml/ocaml//commit/979ce41050ddaf772cd1f372b571b924d35a4325)  
+`979ce41 | non-merge     | done      |` [Use a dedicated primitive for Lazy blocks (#13867)](https://github.com/ocaml/ocaml//commit/979ce41050ddaf772cd1f372b571b924d35a4325)  
 `8fe740d | non-merge     | skip      |` [Allow unboxing of static catch parameters with flambda (#13758)](https://github.com/ocaml/ocaml//commit/8fe740dd1c5b4d5496a9b0f9ed38755036ed13a9)  
 `c18466e | merge PR13526 | skip      |` [Simplify the build of cross compilers](https://github.com/ocaml/ocaml//pull/13526)  
 `703ba8e | merge PR13050 | skip      |` [Use '$' instead of '.' to separate module from identifiers in symbols](https://github.com/ocaml/ocaml//pull/13050)  
