@@ -12,7 +12,7 @@ Classification: `now` = must do during upgrade, `later` = can do later, `skip` =
 `1b09b92 | merge PR13169 | now       |` [A document type for error messages](https://github.com/ocaml/ocaml//pull/13169)  
 `d0ac496 | merge PR13003 | now       |` [runtime/array.c: rename make-array functions](https://github.com/ocaml/ocaml//pull/13003)  
 `bc0bda9 | merge PR13047 | now       |` [Add Sys.poll_actions to run pending runtime actions](https://github.com/ocaml/ocaml//pull/13047)  
-`1680bfe | merge PR12084 | now       |` [Check link order when creating archive and when using ocamlopt ](https://github.com/ocaml/ocaml//pull/12084)  
+`1680bfe | merge PR12084 | maybe later |` [Check link order when creating archive and when using ocamlopt ](https://github.com/ocaml/ocaml//pull/12084)  
 
 `46c7582 | non-merge     | skip      |` [symbol names: revert to using `$` only on macOS and Windows (#14143)](https://github.com/ocaml/ocaml//commit/46c7582adac0ae6f87c319f5fb07e151f25aed8c)  
 `e5a0e1b | merge PR14074 | later     |` [Emit `stlr` instead of `dmb ishld; str` for stores on Apple Silicon macOS](https://github.com/ocaml/ocaml//pull/14074)  
