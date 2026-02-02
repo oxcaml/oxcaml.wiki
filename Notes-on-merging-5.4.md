@@ -13,3 +13,4 @@ _To be investigated further_: highlighting [ocaml-ppx/ppxlib#618](https://github
 
 # Things it would have been useful to have upstreamed already
 - https://github.com/oxcaml/oxcaml/pull/753 - conflicts with dynlink\_compilerlibs stuff in #12031 especially
+- https://github.com/oxcaml/oxcaml/pull/1036 - same
