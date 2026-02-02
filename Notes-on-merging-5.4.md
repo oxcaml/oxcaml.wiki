@@ -10,3 +10,6 @@ The PRs are [#11996](https://github.com/ocaml/ocaml/pull/11996) (main one), as w
 
 ## ppxlib - parsetree changes
 _To be investigated further_: highlighting [ocaml-ppx/ppxlib#618](https://github.com/ocaml-ppx/ppxlib/issues/618) related to parsetree changes coming from [ocaml/ocaml#13302](https://github.com/ocaml/ocaml/pull/13302) which is a Merlin-related, not OxCaml, change. IIUC ppxlib is still using the 5.2 AST internally.
+
+# Things it would have been useful to have upstreamed already
+- https://github.com/oxcaml/oxcaml/pull/753 - conflicts with dynlink\_compilerlibs stuff in #12031 especially
