@@ -1,3 +1,7 @@
+## Things to do before releasing the resulting compiler
+
+- **Bump the magic number.** The magic number was not changed during the merge.
+
 ## Backporting the format doc PRs
 
 The PRs are #13169 (main one), #13311, #13487, and #13365. 
