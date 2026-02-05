@@ -8,6 +8,8 @@ The PRs are #13169 (main one), #13311, #13487, and #13365.
 - #13169 changes error reporting in linkdeps.mli and linkdeps.ml, which are only introduced in #12084. We are missing them, but it should only be small formatting changes. There were also very minor formatting changes in files we do not have (asmlibrarian.ml, asmpackager.ml, polling.ml, rawprinttyp.ml) ~~and that no longer apply in (emitaux.ml, emitaux.mli)~~. emitaux has moved. But the corresponding PR updates the error reporting.
 - #13311 reverts some of the original changes for `report_error` functions. It's situation is similar about files where it applies (including linkdeps related changes).
 
+cf. Notes in https://github.com/oxcaml/oxcaml/pull/5357#pullrequestreview-3756136455 - some of the formatting changes (to use inline code styling more) are accidentally missing in OxCaml. These should be perfectly safe to restore when resolving conflicts in the main 5.4 merge.
+
 **If/when we port over the linkdeps changes, we should remember to update the error reporting to the Format_doc version where appropriate.**
 
 ## Backporting the removal of dynlink_compilerlibs
