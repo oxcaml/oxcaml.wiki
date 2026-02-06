@@ -2,6 +2,13 @@
 
 - **Bump the magic number.** The magic number was not changed during the merge.
 
+## Loose ends
+
+- https://github.com/oxcaml/oxcaml/pull/5357 backported Format_doc from upstream. There are two things that need tiding up:
+   + Three places in the compiler now use the deprecated printer to keep the old evaluation order. We should switch these over and investigate.
+   + We use `Location.print_loc` in lots of places where we shouldn't capitalize. The diff in this PR is an example. We should investigate where else we can improve error messages here.
+
+
 ## Backporting the format doc PRs
 
 The PRs are #13169 (main one), #13311, #13487, and #13365. 
