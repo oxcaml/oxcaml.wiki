@@ -152,20 +152,20 @@ index 241849bd60..194e8e06ca 100644
 ## Runtime C primitives changed between upstream 5.2 and 5.4
 - [ ] [#13617](https://github.com/ocaml/ocaml/pull/13617) - removed `caml_dummy_function` and `caml_alloc_dummy_infix` (dead code - looks to be true for OxCaml as well)
 - [ ] [#13933](https://github.com/ocaml/ocaml/pull/13933) - added `caml_alloc_dummy_lazy` and `caml_update_dummy_lazy`
-- [ ] [#13003](https://github.com/ocaml/ocaml/pull/13003) - renamed (old names kept for compatibility)
+- [x] [#13003](https://github.com/ocaml/ocaml/pull/13003) - renamed (old names kept for compatibility) **downstreamed in [#5339](https://github.com/oxcaml/oxcaml/pull/5339)**
 	- `caml_make_vect` => `caml_array_make`
 	- `caml_make_float_vect` => `caml_array_create_float`
 	- `caml_make_array` => `caml_array_of_uniform_array`
-- [ ] [#13404](https://github.com/ocaml/ocaml/pull/13404) - added `caml_atomic_load_field`, `caml_atomic_exchange_field`, `caml_atomic_cas_field` and `caml_atomic_fetch_add_field`
+- [x] [#13404](https://github.com/ocaml/ocaml/pull/13404) - added `caml_atomic_load_field`, `caml_atomic_exchange_field`, `caml_atomic_cas_field` and `caml_atomic_fetch_add_field` **downstreamed in [#4138](https://github.com/oxcaml/oxcaml/pull/4138)**
 - [ ] [#13543](https://github.com/ocaml/ocaml/pull/13543) - added `caml_blake2_bytes` and `caml_md5_bytes`
 - [ ] [#13361](https://github.com/ocaml/ocaml/pull/13361) - added `caml_floatarray_append`, `caml_floatarray_fill`, `caml_floatarray_fill_unboxed`, `caml_floatarray_make`, `caml_floatarray_make_unboxed`, `caml_floatarray_sub`, `caml_uniform_array_append`, `caml_uniform_array_blit`, `caml_uniform_array_fill`, `caml_uniform_array_make` and`caml_uniform_array_sub`
 - [ ] [#13362](https://github.com/ocaml/ocaml/pull/13362) - added `caml_floatarray_concat` and `caml_uniform_array_concat`
 - [ ] [#12994](https://github.com/ocaml/ocaml/pull/12994) - removed `caml_drop_continuation`
-- [ ] [#13171](https://github.com/ocaml/ocaml/pull/13171) - added `caml_ml_domain_index`
+- [x] [#13171](https://github.com/ocaml/ocaml/pull/13171) - added `caml_ml_domain_index` **downstreamed in [#2942](https://github.com/oxcaml/oxcaml/pull/2942)**
 - [ ] [#13861](https://github.com/ocaml/ocaml/pull/13861) - added `caml_ml_gc_ramp_down` and `caml_ml_gc_ramp_up`
-- [ ] [#13419](https://github.com/ocaml/ocaml/pull/13419) - added `caml_ml_runtime_events_path`
-- [ ] [#13047](https://github.com/ocaml/ocaml/pull/13047) - added `caml_process_pending_actions_with_root`
+- [ ] [#13419](https://github.com/ocaml/ocaml/pull/13419) - added `caml_ml_runtime_events_path` **downstreamed in [#3596](https://github.com/oxcaml/oxcaml/pull/3596)**
+- [x] [#13047](https://github.com/ocaml/ocaml/pull/13047) - added `caml_process_pending_actions_with_root` **downstreamed in [#2942](https://github.com/oxcaml/oxcaml/pull/2942)**
 - [ ] [#13843](https://github.com/ocaml/ocaml/pull/13843) - added `caml_sys_convert_signal_number` and `caml_sys_rev_convert_signal_number`
-- [ ] [#13727](https://github.com/ocaml/ocaml/pull/13727) - added `caml_sys_getenv_opt`
-- [ ] [#13589](https://github.com/ocaml/ocaml/pull/13589) - added `caml_sys_io_buffer_size`
+- [x] [#13727](https://github.com/ocaml/ocaml/pull/13727) - added `caml_sys_getenv_opt` **downstreamed in [#5076](https://github.com/oxcaml/oxcaml/pull/5076)**
+- [x] [#13589](https://github.com/ocaml/ocaml/pull/13589) - added `caml_sys_io_buffer_size` **downstreamed in [#5078](https://github.com/oxcaml/oxcaml/pull/5078)**
 - [ ] [#13435](https://github.com/ocaml/ocaml/pull/13435) - added `caml_sys_temp_dir_name`
