@@ -7,6 +7,7 @@
 - [#5357](https://github.com/oxcaml/oxcaml/pull/5357) backported Format_doc from upstream. There are two things that need tiding up:
    - [ ] Three places in the compiler now use the deprecated printer to keep the old evaluation order. We should switch these over and investigate.
    - [ ] We use `Location.print_loc` in lots of places where we shouldn't capitalize. The diff in this PR is an example. We should investigate where else we can improve error messages here.
+   - [ ] Warning 189 is now 75 - any use of the number (either explicitly `-w +189` or in a range of warning numbers, e.g. to turn on all OxCaml warnings) will silently be ignored. Expect most uses to be a warning name. (separately: we should harden the parsing of warning numbers so that invalid numbers are rejected, as upstream)
 
 
 ## Backporting the format doc PRs
