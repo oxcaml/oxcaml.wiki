@@ -150,7 +150,7 @@ index 241849bd60..194e8e06ca 100644
 ```
 
 ## Runtime C primitives changed between upstream 5.2 and 5.4
-- [ ] [#13617](https://github.com/ocaml/ocaml/pull/13617) - removed `caml_dummy_function` and `caml_alloc_dummy_infix` (dead code - looks to be true for OxCaml as well)
+- [ ] [#13617](https://github.com/ocaml/ocaml/pull/13617) - removed `caml_alloc_dummy_function` and `caml_alloc_dummy_infix` (dead code - looks to be true for OxCaml as well)
 - [ ] [#13933](https://github.com/ocaml/ocaml/pull/13933) - added `caml_alloc_dummy_lazy` and `caml_update_dummy_lazy`
 - [x] [#13003](https://github.com/ocaml/ocaml/pull/13003) - renamed (old names kept for compatibility) **downstreamed in [#5339](https://github.com/oxcaml/oxcaml/pull/5339)**
 	- `caml_make_vect` => `caml_array_make`
