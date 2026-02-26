@@ -9,6 +9,7 @@
    - [ ] We use `Location.print_loc` in lots of places where we shouldn't capitalize. The diff in this PR is an example. We should investigate where else we can improve error messages here.
    - [ ] Warning 189 is now 75 - any use of the number (either explicitly `-w +189` or in a range of warning numbers, e.g. to turn on all OxCaml warnings) will silently be ignored. Expect most uses to be a warning name. (separately: we should harden the parsing of warning numbers so that invalid numbers are rejected, as upstream)
    - [ ] bytecomp overhauled the detection of link order errors and added utils/linkdeps.ml. This should be plumbed into optcomp in the same way.
+   - [ ] We should plumb in 5.1's compressed marshalling even if only to disable - the conflicts in the compiler are an unnecessary papercut
 
 
 ## Backporting the format doc PRs
