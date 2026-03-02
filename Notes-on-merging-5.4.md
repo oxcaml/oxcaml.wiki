@@ -1,6 +1,8 @@
 ## Things to do before releasing the resulting compiler
 
 - **Bump the magic number.** The magic number was not changed during the merge.
+- **Delete or clean up auxiliary scripts** At least the patdiff4 script.
+- **Remove CRs** Search through the diff and remove CRs that are pointless after the merge.
 
 ## Loose ends
 
