@@ -3,6 +3,7 @@
 - **Bump the magic number.** The magic number was not changed during the merge.
 - **Delete or clean up auxiliary scripts** At least the patdiff4 script.
 - **Remove CRs** Search through the diff and remove CRs that are pointless after the merge.
+- **Add tests for effect-matching and layouts** The merge pulled in support for match statements with effect handlers. We require every layout involved to be value, and we should add tests for the errors for the unsupported ones.
 
 ## Loose ends
 
