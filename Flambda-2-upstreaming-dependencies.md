@@ -2,7 +2,7 @@
 
 * Need to merge `Oxcaml_args` and `Oxcaml_flags` into `Clflags`, there is no need for these to be separate now.  Good job for AI **oxcaml - @mshinwell**
 
-* `Symbol`, `Compilation_unit` etc - these really all formed part of a single item of work spread out over time.  There was preliminary upstream approval for part of this, via https://github.com/ocaml/RFCs/pull/13.  This work means one user-facing change: you need to specify `-pack` when building a `.cmi` file.
+* `Symbol`, `Compilation_unit` etc - these really all formed part of a single item of work spread out over time.  There was preliminary upstream approval for part of this, via https://github.com/ocaml/RFCs/pull/13.  This work means one user-facing change: you need to specify `-pack` when building a `.cmi` file. **@mshinwell / @dra27 to define the outline scope for this**
 
 * `Target_system` is absent upstream
 
