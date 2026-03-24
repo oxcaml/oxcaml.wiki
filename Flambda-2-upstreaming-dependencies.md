@@ -26,7 +26,7 @@
 
 ## Runtime
 
-* Asynchronous exceptions **design document from @stedolan**
+* Asynchronous exceptions **design document from @mshinwell / @stedolan**
   - Including fixing known packaging issues (Alt-Ergo / Frama-C?)
 
 ## Build system
