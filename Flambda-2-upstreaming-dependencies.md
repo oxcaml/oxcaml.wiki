@@ -14,7 +14,7 @@
 
 ### Frontend types propagating further
 
-* `Scalar`
+* `Scalar` (probably ties into `Cmm_helpers` changes)
 
 * Probably more here, maybe things relating to local modes
 
