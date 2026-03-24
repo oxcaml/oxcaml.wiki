@@ -1,0 +1,33 @@
+## Frontend, driver, etc
+
+* Need to merge `Oxcaml_args` and `Oxcaml_flags` into `Clflags`, there is no need for these to be separate now.  Good job for AI
+
+* `Symbol`, `Compilation_unit` etc - these really all formed part of a single item of work spread out over time.  There was preliminary upstream approval for part of this, via an old RFC
+
+* `Target_system` is absent upstream
+
+## Lambda / middle end
+
+* `Debuginfo.t` is very different in oxcaml.  We should probably make an Flambda-specific version of this, although changes will likely still be needed in the existing one
+
+* Translation from upstream `Lambda` to oxcaml `Lambda` to avoid changing `Lambda_to_flambda` too much.  AI should be able to produce a pretty decent initial attempt at this
+
+### Frontend types propagating further
+
+* `Scalar`
+
+* Probably more here, maybe things relating to local modes
+
+## Backend
+
+* Representation of exceptions
+
+* Many changes (including formatting) in `Cmm_helpers`
+
+## Runtime
+
+* Asynchronous exceptions
+
+## Build system
+
+* Problems with name clashes (e.g. with `Name` in `ocamldoc`).  Should we do the namespacing hack?
