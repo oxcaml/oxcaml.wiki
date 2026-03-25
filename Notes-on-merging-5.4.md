@@ -20,6 +20,7 @@
 - [ ] Unify handling of mutability + atomicity with upstream.
 - [ ] Upstream's implementation of `match f x with effect .. -> ..` optimises for simple function application. We haven't kept that because we can't be certain about the layout, but it should be possible to annotate `Lapply` with the required information and so enable the optimisation for value layouts (cf. comment in lambda/translcore.ml in `transl_handler`)
 - [ ] We've deleted the root `.depend` file, but there are various others which remain. There's no purpose to these - we can't keep them up to date with our changes, so it would be better to remove them all. They are trivial to (re-)generate upstream.
+- [ ] Check whether the ramp_up and ramp_down externals in Gc can marked @@ portable rather than @@ nonportable.
 
 ## Backporting the format doc PRs
 
