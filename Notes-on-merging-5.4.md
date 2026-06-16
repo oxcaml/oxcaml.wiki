@@ -16,7 +16,7 @@
 
 - [ ] We should plumb in 5.1's compressed marshalling even if only to disable - the conflicts in the compiler are an unnecessary papercut - [#5533](https://github.com/oxcaml/oxcaml/pull/5533)
 - [x] Type of `Env.set_current_unit` differs from upstream (OxCaml takes `Unit_info.t option`) - I don't think it's ever called with `None`, so it'd be better to match upstream (which has introduced this function)
-- [ ] In `gc.mli`, upstream changed verbose flags from 3-digit to 4-digit hex and added two new flags (GC debugging messages and Address space reservation changes). We have already changed this format, but we should check whether our flags are still accurate.
+- [x] In `gc.mli`, upstream changed verbose flags from 3-digit to 4-digit hex and added two new flags (GC debugging messages and Address space reservation changes). We have already changed this format, but we should check whether our flags are still accurate.
 - [ ] Sort the errors in typecore.mli to reduce future merge conflicts.
 - [ ] Unify handling of mutability + atomicity with upstream.
 - [ ] Upstream's implementation of `match f x with effect .. -> ..` optimises for simple function application. We haven't kept that because we can't be certain about the layout, but it should be possible to annotate `Lapply` with the required information and so enable the optimisation for value layouts (cf. comment in lambda/translcore.ml in `transl_handler`)
